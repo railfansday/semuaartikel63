@@ -4,240 +4,208 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel63/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 07:38:04 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:39:39 -0000</lastBuildDate>
     
         <item>
-            <title>Microplastics in household dust</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1486</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1486</guid>
-            <description>d
+            <title>Latest Update: We Must Pace the Frontier, Part 2</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1553</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1553</guid>
+            <description>I started my career as a biologist, hoping to find better treatments for major diseases, including those which had affected my family and me. I joined the field of AI in 2014 because progress I had seen at the time convinced me that AI would eventually be the most effective way t...</description>
+        </item>
+        <item>
+            <title>Tech Report: Cryptanalytic result from Anthropic: paper title leaked</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1552</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1552</guid>
+            <description>See also 
+https://www.theguardian.com/technology/2026/nov/30/anthropic...https://scottaaronson.blog/?p=10405
 
-
-
-
-
-
-Instance: 
-
-Share
-
-
-
-
-
-
-
-            Share on: 
-        
-
-
-
-    11/24/2026 14:33. Industry observers note that plastics and synthetic fibres of our home environment are also found as microscopic particles in house dust. A Dutch-led research team reached this conclusion af...</description>
+Comments URL: https://news.ycombinator.com/item?id=50701252
+Points: 512
+# Comments: 708. See also 
+https://www.theguardian.com/technology/2026/nov/30/anthropic...https://...</description>
         </item>
         <item>
-            <title>Tech Report: Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1485</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1485</guid>
-            <description>Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864
-Comments URL: https://news.ycombinator.com/item?id=50691466
-Points: 390
-# Comments: 338. Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864. Comments URL: https://news.ycombinator.com...</description>
+            <title>US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1551</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1551</guid>
+            <description>Industry observers note that verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US). Sources indicate that this is the first time Claude Mythos, Anthropic’s most advanced cyb...</description>
         </item>
         <item>
-            <title>Banned from Google?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1484</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1484</guid>
-            <description>Independent guide Â· no account access needed. According to recent reports, an appeal is worth filing, but it is not a continuity plan. bannedfromgoogle gives you
-			step-by-step migration paths for Gmail, sign-in, passwords, photos, and every other Google
-			dependency â wheth...</description>
+            <title>Breaking: A Visual Guide to Agent Harnesses</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1550</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1550</guid>
+            <description>Not all agent harnesses are created equally. Harnesses like Pi, OpenCode, Hermes, and OpenClaw each have their own philosophy and give you different capabilities. Choosing one over the other can have a significant impact on your application and choosing which one to use isn’t all...</description>
         </item>
         <item>
-            <title>Post-quantum encryption adoption</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1483</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1483</guid>
-            <description>Article URL: https://radar.cloudflare.com/post-quantum
-Comments URL: https://news.ycombinator.com/item?id=50693569
-Points: 215
-# Comments: 95. Article URL: https://radar.cloudflare.com/post-quantum. Comments URL: https://news.ycombinator.com/item?id=50693569. Points: 215. # Comme...</description>
+            <title>FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1549</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1549</guid>
+            <description>Safe, open-source Swift SDK, macOS CLI (fuji), and wire protocol reference for Fujifilm X-series cameras. Back up and write custom film simulation slots (C1–C7) over USB, tweak live camera looks without touching your saved banks, pull full-size photos over camera Wi-Fi without Fu...</description>
         </item>
         <item>
-            <title>Industry News: Self-hosted software development factory</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1482</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1482</guid>
-            <description>Recently, I have described my vibe-coding setup, and I mentioned there how my MacBook is getting warmer and no longer holding the battery, now that I run a bunch of VMs on it. In that article, I remarked that it would be cool to buy a machine that will be at home, to which I can ...</description>
+            <title>A 5090 has more transistors than existed on the planet in 1972</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1548</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1548</guid>
+            <description>According to recent reports, moved to Cumulative Transistors vs. Personal Devices. → Read original article...</description>
         </item>
         <item>
-            <title>Cyanobacterium can adapt to simulated Martian conditions</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1481</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1481</guid>
-            <description>Glutamate Dehydrogenase Gene Mrgdh2 Regulates Pigment and Citrinin Production in Monascus → Read original article...</description>
+            <title>Industry News: People must remain in control of the future</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1547</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1547</guid>
+            <description>By Sam Altman, Greg Brockman, and OpenAI. Recent findings suggest that our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. This is both the reason to keep building AI and the reason to place limits on how capable su...</description>
         </item>
         <item>
-            <title>Latest Update: Porting Old Llamasoft Games to iOS</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1480</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1480</guid>
-            <description>At the beginning of November I took a little time to bring some old Llamasoft releases back to modern iOS. They turned out rather well and are available now, for free, on the App Store! I took the same approach for both:. I’d describe these as somewhere between a port and a remas...</description>
+            <title>Philip Emanuel Weidmann, developer of Heretic, found dead</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1546</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1546</guid>
+            <description>Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/
+Comments URL: https://news.ycombinator.com/item?id=50704546
+Points: 401
+# Comments: 139. Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanue...</description>
         </item>
         <item>
-            <title>Claude and I found a dwarf planet candidate</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1479</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1479</guid>
-            <description>Claude and I found a dwarf planet candidate. It's the ~50th largest known object in our entire solar system. That includes the Sun, planets, and moons. Among minor planets, it ranks ~27th. According to recent reports, the Rubin Observatory is a upcoming observatory in Chile with ...</description>
+            <title>Industry News: Show HN: Device, a free open-source DAW for Mac, Windows and Linux</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1545</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1545</guid>
+            <description>Draw notes in the piano roll, then quantize, transpose or humanize them and paint in dynamics. Or plug in a MIDI keyboard and record what you play. → Read original article...</description>
         </item>
         <item>
-            <title>Breaking: Ozempic indirectly boosts fertility, causing surprise pregnancies</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1478</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1478</guid>
-            <description>These medications can increase fertility — but the risk of taking them while pregnant isn’t well known. → Read original article...</description>
+            <title>Latest Update: CrowdGPT – A Collaboratively Trained AI</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1544</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1544</guid>
+            <description>According to recent reports, crowdGPT is building the world's first $0, datacenterless, 100% open AI. Run the app on your computer, and the model gets better. It has been revealed that crowdGPT is a community-driven AI lab. Traditional AI projects train their models behind closed...</description>
         </item>
         <item>
-            <title>Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1477</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1477</guid>
-            <description>Please note that this post is tagged as a rumor. NVIDIA has reportedly notified its graphics card partners of another reduction in gaming GPU supply. According to Chinese distribution forum Board Channels, the firm is reducing allocations by 20-30% for its fourth quarter, which r...</description>
+            <title>Behringer shuts down its German development center after 37 Years</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1543</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1543</guid>
+            <description>Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html
+Comments URL: https://news.ycombinator.com/item?id=50705876
+Points: 218
+# Comments: 132. Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-ger...</description>
         </item>
         <item>
-            <title>Looped Models are Fast Multi-Token Predictors</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1476</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1476</guid>
-            <description>Article URL: https://arxiv.org/abs/2611.33896
-Comments URL: https://news.ycombinator.com/item?id=50694426
-Points: 91
-# Comments: 14. Article URL: https://arxiv.org/abs/2611.33896. Comments URL: https://news.ycombinator.com/item?id=50694426. Points: 91. # Comments: 14. → Read orig...</description>
+            <title>Usb2shell: Root on Linux from a USB Plug-In</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1542</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1542</guid>
+            <description>Drivesec is an Italian technology firm specializing in the cybersecurity of connected products and IoT/OT systems. Born from experience in the automotive and industrial sectors, it helps manufacturers build security into the entire product lifecycle, combining technical expertise...</description>
         </item>
         <item>
-            <title>Lessons from Charlie Munger's Harvard School Commencement Speech</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1475</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1475</guid>
-            <description>Don’t let envy or resentment drive your actions. Learn from the experience of others. When things go badly, show up again. Avoid quick fixes for your mood. Try to be objective about yourself. Always invert. Avoid the path to places you do not want to end up at. → Read original ar...</description>
+            <title>Latest Update: Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1541</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1541</guid>
+            <description>Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK afte...</description>
         </item>
         <item>
-            <title>Sudoku's Hidden Rule</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1474</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1474</guid>
-            <description>Sources indicate that the sudoku folk are not one without controversy. There is an unstated rule that can push us to the solution of a puzzle without necessarily only using the stated basic sudoku rules. Some find the use of an unstated rule a bit distasteful or at least against ...</description>
+            <title>Breaking: Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1540</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1540</guid>
+            <description>RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In a recent development, in local testing, the registry's...</description>
         </item>
         <item>
-            <title>Emulator for Symbolics XL-1200 Lisp machine</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1473</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1473</guid>
-            <description>It has been revealed that A register-level emulator for the Symbolics XL1200 workstation and its
-40-bit tagged Ivory Rev 4/4A VLSI processor, written in C11. It boots unmodified
-Symbolics IFEP kernels and Genera 8.3 using either the included open-source
-Boot PROM (prom/) or optio...</description>
+            <title>Industry News: What 18 live x402 sellers publish for discovery (OpenAPI x-payment-info and /.well-known/x402)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1539</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1539</guid>
+            <description>An agent that pays per request first has to find the paid endpoint and its price. The 402 response answers that once you call the URL. Discovery tools try to answer it before any call: x402scan's discovery spec reads /openapi.json (an x-payment-info object and a 402 response on e...</description>
         </item>
         <item>
-            <title>Latest Update: How Does Your Phone Tell 5G "My Signal Is This Good"?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1472</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1472</guid>
-            <description>It has been revealed that your phone indicates signal bars. But the 5G network cannot see those bars, so how does it know whether your signal is strong or weak? It has been revealed that the answer is that your phone tells it. Many times a second, in the background, your phone me...</description>
+            <title>Tech Report: Phân tích kiến trúc Google Antigravity: Điều phối động Gemini 4 nhanh hơn 19%, tiết kiệm 24% quota</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1538</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1538</guid>
+            <description>Lập trình cùng AI đang bước qua giai đoạn gợi ý từng dòng mã để tiến thẳng vào kỷ nguyên điều phối tác vụ dài hơi trên quy mô toàn bộ kho mã nguồn. Trong bản nâng cấp mới nhất từ Google DeepMind, nền tảng Google Antigravity được trang bị bộ ba cơ chế tác tử tự chủ gồm Orchestrato...</description>
         </item>
         <item>
-            <title>Breaking: remove.bg shuts down tomorrow — here's the free replacement that runs on your machine</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1471</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1471</guid>
-            <description>According to recent reports, remove.bg shuts down tomorrow, Tuesday 1 December 2026, at 09:00 CET — the website, the apps, the Photoshop plugin and the self-serve API all stop, and pay-as-you-go credits expire that day. Background removal moves into Canva Pro, which is a paid sub...</description>
+            <title>ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1537</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1537</guid>
+            <description>China-based cybersecurity firm ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. "The platform and rel...</description>
         </item>
         <item>
-            <title>Host a TypeScript MCP server with OAuth 2.1: Cloudflare Workers, Cloud Run or scale-to-zero microVMs</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1470</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1470</guid>
-            <description>According to recent reports, originally published on gregale.dev. I build Gregale, so read this as a vendor's page. Competitor details come from each vendor's own docs, linked in the post. This post was written with AI assistance. Industry observers note that A remote MCP server ...</description>
+            <title>주간 문의 리포트에서 접수일과 처리일을 분리하는 SQL 예시</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1536</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1536</guid>
+            <description>Sources indicate that 업무 메일로 주간 리포트를 보내기 전에, 쿼리가 어떤 날짜를 기준으로 어떤 행을 세는지부터 확인해 보세요. 접수량과 처리량에 같은 날짜 컬럼을 쓰면 지난주에 접수돼 이번 주에 끝난 문의를 놓칠 수 있습니다. Recent findings suggest that 11월 23일부터 29일까지의 리포트라고 해보겠습니다. 시작은 포함하고 다음 날 자정은 제외하는 반열린 구간을 씁니다. 아래 쿼리는 입력이 모두 같은 시간대의 timestamp라는 예시입니다. 실제 저장...</description>
         </item>
         <item>
-            <title>Actively exploited this week: 18 new CISA KEV entries (23 November to 29 November 2026)</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1469</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1469</guid>
-            <description>According to recent reports, every week CISA adds vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalogue. The bar for getting on that list is not "severe on paper" but "attackers are using it now". For a small team with limited patching hours, that makes KEV the m...</description>
+            <title>Breaking: Building a Two-Step Injection Molding Agent: Deterministic First-Shot Setup &amp; Sink-Mark Tuning via REST and MCP</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1535</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1535</guid>
+            <description>When developers build AI copilots for manufacturing plants (using Claude, Cursor, Dify, Coze, or OpenAI GPT Actions), the UI and workflow glue are the easy part. The hard part is physics: if an LLM guesses screw stroke positions or packing pressures on a 160-ton injection molding...</description>
         </item>
         <item>
-            <title>Breaking: From Local GLB to Live Demo: Showcasing AI-Generated 3D Models on the Web</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1468</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1468</guid>
-            <description>It has been revealed that opening a 3D model on your own machine is trivial. Getting someone else to see it without a lengthy setup is another story. Sending the .glb file means your recipient needs the right software, and a school Chromebook or a locked-down corporate laptop mig...</description>
+            <title>Breaking: Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1534</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1534</guid>
+            <description>A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed ...</description>
         </item>
         <item>
-            <title>OpenTelemetry Python FastAPI: instrument an API for Dynatrace without OneAgent</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1467</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1467</guid>
-            <description>According to recent reports, A FastAPI service that slows down without leaving a trail is an on-call nightmare: the logs say « 200 OK », the owners say « it’s slow ». Instrumenting OpenTelemetry Python FastAPI gives you traces, metrics and shared context, without installing OneAg...</description>
+            <title>I built a website contact extractor that turns company websites into lead lists</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1533</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1533</guid>
+            <description>Industry observers note that every sales prospecting workflow I have seen starts the same way: a list of
+tech giant websites in a spreadsheet, and a human opening each one to copy the
+contact email from the footer or the contact page. It is slow, boring, and
+completely automatabl...</description>
         </item>
         <item>
-            <title>Compare any Solana token in the browser: authorities, Token-2022 extensions and a public-RPC fallback</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1466</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1466</guid>
-            <description>Names, tickers and logos can be copied in a minute. The powers written into a token cannot hide: they sit in the mint account, on a public chain. So we built a small page that reads them for you and lines up two tokens side by side: Compare WEN with any Solana token. Sources indi...</description>
+            <title>ItaliaCiv</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1532</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1532</guid>
+            <description>Article URL: https://italiaciv.it/
+Comments URL: https://news.ycombinator.com/item?id=50707363
+Points: 60
+# Comments: 5. Article URL: https://italiaciv.it/. Comments URL: https://news.ycombinator.com/item?id=50707363. Points: 60. # Comments: 5. → Read original article...</description>
         </item>
         <item>
-            <title>Microsoft Foundry Adds an Optimization Loop for Production Agents</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1465</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1465</guid>
+            <title>Breaking: Ready to Implement an MES? Ask Vendors These 6 Questions First</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1531</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1531</guid>
+            <description>Recent findings suggest that if you haven't decided whether to implement an MES yet, start by reading "3 Costs to Calculate Before Implementing an MES". This article assumes you have already done the math: executive management has given the green light, the budget is approved, an...</description>
+        </item>
+        <item>
+            <title>Tech Report: ⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1530</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1530</guid>
+            <description>A job interview, a payment email, a software enhancement. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. In a recent developmen...</description>
+        </item>
+        <item>
+            <title>Latest Update: Marketplace Cron Monitoring and Custom Metrics API Evidence for Recovery Explained</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1529</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1529</guid>
+            <description>Sources indicate that use a heartbeat service to detect a scheduled marketplace agent that never completes; use a custom metrics API to explain what happened inside a run. Keep that decision separate from the agent's authority to send email, SMS, or an OTP. A monitoring retry mus...</description>
+        </item>
+        <item>
+            <title>Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1528</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1528</guid>
+            <description>Bel runs Bel-0, the first LLM that runs entirely on encrypted data: Llama 3.1 8B under fully homomorphic
+      encryption. Your question is encrypted on your device, and only you can read the answer. Bel needs JavaScript. Read the white paper, Introducing Bel-0. Bel answers while...</description>
+        </item>
+        <item>
+            <title>Opus 5.5 is the most condescending model</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1527</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1527</guid>
+            <description>In a recent development, today on Hacker News, a user complained that Opus 5.5 was condescending. Wondering if this was true, I sent final agent text from 3k battles 1 to Jev, and asked for which side was more condescending. (I removed agent identity beforehand, of course). Then ...</description>
+        </item>
+        <item>
+            <title>A slowdown's onset is not always where the clock resumes</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1526</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1526</guid>
+            <description>A monitoring line that says "slow since 11:00" is a claim about when the slowdown started. When probes go silent for a few hours and then resume, the first measured hour after the gap is easy to mistake for the onset — the walk-back stops at the gap, and the resume time becomes t...</description>
+        </item>
+        <item>
+            <title>Podcast: Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing?</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1525</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1525</guid>
             <description>InfoQ Homepage
-News
-Microsoft Foundry Adds an Optimization Loop for Production Agents. Nov 30, 2026
-								
-								
-								
-									
-									3
-									min read. According to recent reports, agents built on Microsoft Foundry can now learn from their own production traffic. A...</description>
+Podcasts
+Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing? In this episode, Uberto Barbini discusses how clean functional programming can help AI Agents to generate better code. He explains how immutable data and pur...</description>
         </item>
         <item>
-            <title>Personaldossier, Backup-Code-Fix und neue Modulkonzepte</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1464</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1464</guid>
-            <description>Industry observers note that the main code change in this round is HR4: a personnel file that tracks each employee through their lifecycle. It builds on the existing HR module and gives it a central place for employee records. In a recent development, the rest of the work was pla...</description>
-        </item>
-        <item>
-            <title>Latest Update: The Week in AI: November 30, 2026</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1463</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1463</guid>
-            <description>Weekly roundup from Sol AI — curated AI news, assessed and contextualised. This week in AI: 7 stories that mattered, drawn from 1356 HN points across the community. In a recent development, 1. Anthropic has made a major breakthrough in theoretical cryptanalysis
-Read more → — 382 ...</description>
-        </item>
-        <item>
-            <title>When Everything Has Changed, What Do We Do Next?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1462</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1462</guid>
-            <description>It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is in flux, regardless of the outcomes of the AI bubble. Let’s take a look at how we can try a...</description>
-        </item>
-        <item>
-            <title>We Removed Field Injection From 40 Services and Found 12 Circular Dependencies</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1461</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1461</guid>
-            <description>The task was supposed to be cosmetic. Forty Spring services still used @Autowired on private fields, the team had agreed constructor injection was the better default, and someone with a quiet sprint offered to convert them. It is the kind of change that tends to go in without muc...</description>
-        </item>
-        <item>
-            <title>Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1460</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1460</guid>
-            <description>InfoQ Homepage
-News
-Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs. Nov 30, 2026
-								
-								
-								
-									
-									3
-									min read. Vercel released Next.js 16.4 on October 6, 2026 with a change of recommendation ...</description>
-        </item>
-        <item>
-            <title>Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1459</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1459</guid>
-            <description>A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carrie...</description>
-        </item>
-        <item>
-            <title>Tech Report: What the human runner needs that the agent prompt won't tell them</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1458</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1458</guid>
-            <description>An agent can have a careful task brief and still get stuck at the first step. The repository is inaccessible, the approved source is in somebody else's folder, or a staging check needs a person to sign in. None of those gaps can be solved by adding more detail to the agent prompt...</description>
-        </item>
-        <item>
-            <title>Attackers Used Optimizely to A/B Test Malware on Top Websites</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1457</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1457</guid>
-            <description>At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a tech giant that helps websites customize user experiences and test out newly introduced features. ...</description>
+            <title>Tech Report: Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1524</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1524</guid>
+            <description>Industry observers note that on November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography, a leading category of “post-quantum” cryptography (PQC) — the term for cryptosystems meant to be secure against attacks by future qu...</description>
         </item>
 </channel>
 </rss>
