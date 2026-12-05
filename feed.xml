@@ -4,238 +4,208 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel63/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 20:41:59 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:09:28 -0000</lastBuildDate>
     
         <item>
-            <title>Tech Report: CleanYourTV: Remove Ads and Bloat from Android TV and Google TV</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1827</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1827</guid>
-            <description>CH 00 Â· For Android TV and Google TV. Sources indicate that switches off ads and bloatware and puts a small, clean launcher on your TV. No root. Nothing uninstalled. One command undoes it. Switch on Wi-Fi debugging in Developer options. Paste the prompt into your coding assistan...</description>
+            <title>OpenAI's matrix multiplication paper solved a harder problem in computer science</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1858</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1858</guid>
+            <description>https://archive.ph/vNsW4
+
+Comments URL: https://news.ycombinator.com/item?id=50767519
+Points: 152
+# Comments: 24. https://archive.ph/vNsW4. Comments URL: https://news.ycombinator.com/item?id=50767519. Points: 152. # Comments: 24. → Read original article...</description>
         </item>
         <item>
-            <title>HN Jobs Trends</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1826</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1826</guid>
-            <description>Article URL: https://hnjobs.mathieularose.com/
-Comments URL: https://news.ycombinator.com/item?id=50762554
-Points: 226
-# Comments: 138. Article URL: https://hnjobs.mathieularose.com/. Comments URL: https://news.ycombinator.com/item?id=50762554. Points: 226. # Comments: 138. → Rea...</description>
+            <title>How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1857</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1857</guid>
+            <description>Recent findings suggest that probably the strongest evidence that there exists an expensive break
+of 256-bit elliptic curves arrived yesterday, Google announced that
+root and intermediate CA certificates (read: "long-lived") that used
+the ECDSA P-256 curve would not be accepted a...</description>
         </item>
         <item>
-            <title>Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1825</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1825</guid>
-            <description>Sources indicate that the NSA revealed “recent discoveries that impact the security of some cryptographic systems presently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptograp...</description>
+            <title>Latest Update: My OpenAI Dot made a discovery without me asking</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1856</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1856</guid>
+            <description>It has been revealed that since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a “new way to work with AI” that “should change the way you work”, but I saw little reason to orchestrate my work throu...</description>
         </item>
         <item>
-            <title>Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1824</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1824</guid>
-            <description>Fast Rust drop-in replacement for Pandoc 3.13.15.3x to 49.7x the speed of Pandoc 3.13 on 1 MB inputs. One 9.26 MB stripped ARM64 binary. Website ·
-  Playground ·
-  Benchmarks ·
-  Compatibility ·
-  Install ·
-  Integrations ·
-  Docs. In a recent development, weavon converts Markdow...</description>
+            <title>Make Me a Million-Bench: a benchmark where AIs build companies in the real world</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1855</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1855</guid>
+            <description>Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world. According to recent reports, we let Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon start 5 businesses each on Pion. Each business was given...</description>
         </item>
         <item>
-            <title>Where does the Fourier transform come from?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1823</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1823</guid>
-            <description>Recent findings suggest that the Fourier transform is of fundamental importance in science and
-engineering, or so Iâve heard. Itâs always been a mystery to me. Whatever I learned about it in class left my mind soon after I took the
-final exam. But after graduating I eventuall...</description>
+            <title>Industry News: Tinybrowser: A browser running directly in the browser</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1854</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1854</guid>
+            <description>tinybrowser is an experimental headless browser in a single ~19 MB Rust binary. At the moment passing 70.4% of  Web Platform Tests subtests ( 62.5% of files). It speaks Chrome DevTools Protocol and W3C WebDriver (Classic + BiDi), so Playwright and
+      Selenium *should* work. It...</description>
         </item>
         <item>
-            <title>The spectrum between coding and vibe coding</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1822</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1822</guid>
-            <description>(In this text I'll be using terms “AI” and “LLM” pretty much interchangeably). It's interesting how much the engineering community is split right now. On one hand, we have very respectable people like Andrej Karpathy, who even in 2025 mentioned that he doesn't read diffs anymore ...</description>
+            <title>OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1853</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1853</guid>
+            <description>Recent findings suggest that https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342
+Points: 161
+# Comments: 84. https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombina...</description>
         </item>
         <item>
-            <title>I pen plotted secp256k1 (Bitcoin's elliptic curve)</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1821</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1821</guid>
-            <description>This week in the wonderful world of AI-generated anxiety, we wondered whether the foundations of everything that keeps our communications secure were completely broken. We're not sure. According to recent reports, the past few weeks in tech world have been a tiny bit exhausting. ...</description>
+            <title>Reading Log #5 — It went from 51% to 96%. Here is what that number does not say.</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1852</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1852</guid>
+            <description>Reading Log — a serialized research diary. One system, one gaming GPU, one week of public benchmarks: what broke, what was falsified, and the day it learned to read real paper. Eight episodes, one per day. All numbers are dated and signed with commits in the open repo. First, wha...</description>
         </item>
         <item>
-            <title>Icewind Dale</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1820</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1820</guid>
-            <description>Article URL: https://www.filfre.net/2026/12/icewind-dale/
-Comments URL: https://news.ycombinator.com/item?id=50763626
-Points: 122
-# Comments: 74. Article URL: https://www.filfre.net/2026/12/icewind-dale/. Comments URL: https://news.ycombinator.com/item?id=50763626. Points: 122. #...</description>
+            <title>Time trackers that work for Linux developers</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1851</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1851</guid>
+            <description>The right time tracker for a Linux developer depends on where the work happens. TimeUno cannot track a Linux desktop. It has a headless Linux agent for servers, which tracks AI coding tools you run over SSH, and nothing else on Linux. I work on TimeUno, so I will be direct about ...</description>
         </item>
         <item>
-            <title>Acute Effects of Fasting on Cognitive Performance: A Systematic Review</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1819</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1819</guid>
-            <description>Article URL: https://psycnet.apa.org/fulltext/2026-76741-001.html
-Comments URL: https://news.ycombinator.com/item?id=50763966
-Points: 34
-# Comments: 22. Article URL: https://psycnet.apa.org/fulltext/2026-76741-001.html. Comments URL: https://news.ycombinator.com/item?id=50763966....</description>
+            <title>Industry News: "Connection refused" on SSH right after adding your key: fail2ban did it</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1850</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1850</guid>
+            <description>I have done this to myself on a fresh VPS, and I have seen it in other people's setups too. Once you understand the sequence, it takes five minutes to fix and you will not repeat it. The pattern is almost always the same:. Industry observers note that the difference between the t...</description>
         </item>
         <item>
-            <title>Into which trinitarian heresy hath ye fallen?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1818</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1818</guid>
-            <description>To keep the picture, press and hold it, or right-click it. → Read original article...</description>
+            <title>Industry News: Get more data: 2,101 clones, 454 GB, 163 MB of product</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1849</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1849</guid>
+            <description>I said "get more data". The machine heard "clone everything". 2,101 repos. 454 GB. The durable product: 163 MB. Scaffolding to product: 2,700:1. This is post 3 of 7. 30-second narrated video. The training run died by its own logging — the MLflow sqlite write failed with a flush e...</description>
         </item>
         <item>
-            <title>Latest Update: Rare books destroyed in freakish truck crash, upending Oakland man's future</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1817</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1817</guid>
-            <description>https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo...https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364
-Points: 109
-# Comments: 28. In a recent development, https://oaklandside.org/2026/06/15/pratu...</description>
+            <title>💬 Diskusikan Desain Hardware POS Edge Anda</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1848</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1848</guid>
+            <description>💡 Originally published on Bijak Technology Enterprise Journal with full interactive parameter benchmarks. Point of sale (POS) peripheral communication failures and sudden cloud disconnection during peak retail hours represent a major operational risk. When local ISP connections a...</description>
         </item>
         <item>
-            <title>Open Source Volumetric Capture</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1816</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1816</guid>
-            <description>OpenVolCap is a free and open source volumetric capture system for capturing 4-dimensional human performance
-          data. Using DIY Raspberry Pi-based cameras, the “Chump” system allows for simple, affordable “one-click”
-          capture and data processing pipeline to Postsh...</description>
+            <title>React 19.2 Activity in Next.js 16: Hidden Routes, Re-running Effects, and Where useEffectEvent Fits — Field Notes</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1847</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1847</guid>
+            <description>According to recent reports, headline: React's  component, added in React 19.2, hides a subtree with display: none and cleans up its Effects while keeping its React state and DOM, and Next.js 16 with cacheComponents: true uses it to keep up to 3 visited routes alive instead of un...</description>
         </item>
         <item>
-            <title>Claude still falls for old jailbreak exploits</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1815</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1815</guid>
-            <description>The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot. David Kuszmar is a lead AI researcher at media research lab Gazzetta and an independent cybersecurity researcher. In Times Square, Anthropic ads loomed large on the day of its initial public ...</description>
+            <title>Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1846</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1846</guid>
+            <description>At Triplebit we use a custom build of Caddy to add support for a few plugins not included by default, but it is especially relevant today because we now also include support for secp384r1mlkem1024 and secp256r1mlkem768, neither of which Caddy natively exposes as a configuration o...</description>
         </item>
         <item>
-            <title>Our next chapter: Thunderbird Technologies Corporation</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1814</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1814</guid>
-            <description>Thunderbird’s story has always been shaped by the people who believe in it. According to recent reports, several years ago, that belief carried us through an uncertain time. Thunderbird, an email application used by 20 million people worldwide, was a community supported project w...</description>
+            <title>Tech Report: Why I made my SQL client show "how many rows" before every PATCH</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1845</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1845</guid>
+            <description>In a recent development, I'm building a SQL client called VeqSQL. The idea is simple: it stops you before you run something you can't undo. This post explains what "stopping" means in practice. Sources indicate that that's an UPGRADE with the WHERE forgotten. Even if you notice t...</description>
         </item>
         <item>
-            <title>Darling: Steam, WebKit and the Road to Mac OS 9</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1813</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1813</guid>
-            <description>We've made some very nice progress since the last post. Steam now runs under Darling, and so do VLC, Cuphead and Age of Empires II. Our support for Carbon-era applications is growing quickly, Darling has gained its own Finder and System Preferences, and the build now includes App...</description>
+            <title>Fail-Closed 403 Revocation &amp; 19.11 ms Hot Recall Verification for ZeroOS v2.0.0-GA + LongMemOS</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1844</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1844</guid>
+            <description>Production AI agents require two properties that rarely coexist cleanly: deterministic authorization revocation and low-latency memory retrieval. If a compromised session token or expired tenant capability triggers a permissive fallback or an ambiguous 400 Bad Request error, memo...</description>
         </item>
         <item>
-            <title>Rust is being rewritten in C#</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1812</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1812</guid>
-            <description>This month's enhancement brings celebrations for Rust's 13th birthday, as well as Tattoos, Improved Rain, a Tech Tree Reshuffle, Rust Premium, Twitch Rivals, and many bug fixes, optimisations, and quality of life improvements! → Read original article...</description>
+            <title>Breaking: Microsoft Debuts Offensive, Defensive Security Tools for the AI Era</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1843</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1843</guid>
+            <description>At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems. → Read original article...</description>
         </item>
         <item>
-            <title>Show HN: Plastic disk force chain simulator</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1811</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1811</guid>
-            <description>Drag a disc · Pull the side plate · Hold to remove. → Read original article...</description>
+            <title>What broke when I enabled PQC for Git and SSH</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1842</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1842</guid>
+            <description>Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f
+Comments URL: https://news.ycombinator.com/item?id=50770294
+Points: 53
+# Comments: 11. Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f. Co...</description>
         </item>
         <item>
-            <title>Hafenbaron – an economic simulation in the style of 'Ports of Call'</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1810</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1810</guid>
-            <description>Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html
-Comments URL: https://news.ycombinator.com/item?id=50765576
-Points: 9
-# Comments: 0. Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html. Comments URL: https://news.ycombinator.com/item?id=5076557...</description>
+            <title>Latest Update: How Security Vendors Are Tackling Access-Control Challenges for AI Agents</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1841</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1841</guid>
+            <description>Industry observers note that identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors' approaches vary, so CISOs face a choice. → Read original article...</description>
         </item>
         <item>
-            <title>Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1809</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1809</guid>
+            <title>When WhatsApp Stops Being Enough for Your Business</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1840</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1840</guid>
+            <description>WhatsApp is a powerful way for a business to talk to customers, and for a small team it works really well. Managing enquiries gets more complicated as the team grows. When several people handle leads and customer conversations, each from their own inbox, the same problems tend to...</description>
+        </item>
+        <item>
+            <title>BetterSPICE is a free, open-source SPICE circuit simulator</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1839</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1839</guid>
+            <description>Industry observers note that betterSPICE (Better SPICE) is a free, open-source SPICE circuit simulator for engineers who want to see a circuit work before they build it. Wires take the colour of their voltage as you edit, current moves through the parts, and a microcontroller run...</description>
+        </item>
+        <item>
+            <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1838</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1838</guid>
+            <description>It has been revealed that the U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog,...</description>
+        </item>
+        <item>
+            <title>Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1837</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1837</guid>
             <description>InfoQ Homepage
 News
-Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ. Dec 04, 2026
+Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm. Dec 05, 2026
 								
 								
 								
 									
-									4
-									min read. Microsoft recently made Azure HorizonDB generally available, providing teams a ma...</description>
+									2
+									min read. It has been revealed that cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress ...</description>
         </item>
         <item>
-            <title>Measuring model capabilities for pacing the frontier</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1808</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1808</guid>
-            <description>By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic. Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time, going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier: ...</description>
+            <title>Agent-Readiness Report: tide.ad — 55/100 (C)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1836</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1836</guid>
+            <description>Every week thousands of products claim to be "agent-ready". Almost nobody checks whether an actual AI agent can discover and use them without a human. Agent-Readiness Report is an automated public audit of agent-facing products — the same class of friction log we produce when int...</description>
         </item>
         <item>
-            <title>C64 3D first person game written in assembly by an LLM</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1807</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1807</guid>
-            <description>A newly introduced 3D game for the Commodore 64. "He drove out the man, and at the east of the garden he placed cherubim and a
-flaming sword that turned every way…". ▶ Watch the trailer  ·  Play it in your browser. Can an unmodified C64 run a first-person 3D game at full resoluti...</description>
+            <title>Breaking: Strings in text-overflow: A Win for Truncated Text!</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1835</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1835</guid>
+            <description>It has been revealed that chrome 157 implemented text-overflow:  following Firefox 9, which was released in, uhhh… 2011. Safari 27.3 Beta has also shipped it, so we can expect it to be Baseline soon. According to recent reports, but what does text-overflow:  do, exactly? Well, te...</description>
         </item>
         <item>
-            <title>Latest Update: Presentation: The Hidden Power of Boring Problems</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1806</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1806</guid>
-            <description>InfoQ Homepage
-Presentations
-The Hidden Power of Boring Problems. Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage innovation tokens, re...</description>
+            <title>Breaking: Millions of PLCs At Risk From 40 Latest CODESYS Bugs</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1834</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1834</guid>
+            <description>Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution. → Read original article...</description>
         </item>
         <item>
-            <title>Tech Report: AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1805</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1805</guid>
-            <description>InfoQ Homepage
-News
-AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents. Dec 04, 2026
-								
-								
-								
-									
-									3
-									min read. AWS has introduced AWS Greenlight, an automated reasoning service that drafts policies for an agent's...</description>
+            <title>Pipedream Cybersecurity Incident</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1833</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1833</guid>
+            <description>We have contacted all customers with affected credentials. Pipedream connectors remain disabled. No components marked as affected. Sources indicate that we have contacted all customers with affected credentials. Pipedream connectors remain disabled. Sources indicate that followin...</description>
         </item>
         <item>
-            <title>Latest Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1804</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1804</guid>
-            <description>An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity organization Rapid7 remarked on Wednesday. The technique is one of nine vulnerabilities d...</description>
+            <title>Latest Update: Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1832</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1832</guid>
+            <description>A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to latest findings from Italian digital rights group Osservatorio Nessuno. Sources indicate that the ...</description>
         </item>
         <item>
-            <title>What is a desktop AI agent, and how is it different from a browser agent?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1803</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1803</guid>
-            <description>According to recent reports, I work on Denker, a desktop AI agent. This post is adapted from a post on our blog. Most people first met AI as a chat window. You ask, it answers, and you do the clicking. A newer kind of tool takes the next step: it works in the apps on your own com...</description>
+            <title>Building PostedIn: the workflow behind a LinkedIn content service</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1831</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1831</guid>
+            <description>In a recent development, the visible part of PostedIn is straightforward: a person requests LinkedIn content, reviews a prepared batch and publishes it. Building the product means deciding what happens between those steps. In a recent development, has the request been accepted? I...</description>
         </item>
         <item>
-            <title>CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1802</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1802</guid>
-            <description>InfoQ Homepage
-News
-CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development. Dec 04, 2026
-								
-								
-								
-									
-									3
-									min read. In a recent development, circleCI is expanding its Smarter Testing capabilities to help...</description>
+            <title>Why Naive Unit-Price Math Misprices Protein Per Gram (Building a 65-Line TypeScript Nutrition Comparator)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1830</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1830</guid>
+            <description>If you have ever tried building a grocery budget app, macro tracker, or nutrition comparator, you swiftly run into a surprisingly tricky unit-economics problem: supermarket shelf labels normalize by gross weight ($/kg or $/oz), which completely hides the real cost per gram of pro...</description>
         </item>
         <item>
-            <title>Latest Update: Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1801</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1801</guid>
-            <description>Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. Industry observers note that from that date, under the plan Google unveiled...</description>
-        </item>
-        <item>
-            <title>The workspace assistant: one shared feed, one ticket per request</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1800</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1800</guid>
-            <description>The workspace assistant is one assistant per workspace that the whole team talks to in one place. Its own page describes it this way: "Ask for work in one shared feed. The assistant opens a ticket for each request and reports back here.". Recent findings suggest that each ticket ...</description>
-        </item>
-        <item>
-            <title>Why I Built SpeedMint: A Fast, Zero-Clutter Video Speed Controller (0.25x to 10x)</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1799</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1799</guid>
-            <description>If you watch a lot of tutorials, technical lectures, or Loom walkthroughs, you've probably hit the same walls I did: YouTube caps playback at 2x, many course portals have no speed controls at all, and existing speed extensions either cover subtitles or forget your preferred speed...</description>
-        </item>
-        <item>
-            <title>ARTEX Was Taken Down But 7,596 Latest Consoles Revealed Up Anyway</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1798</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1798</guid>
-            <description>On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. Re...</description>
+            <title>G.SKILL website hacked to distribute malware in software downloads</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1829</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1829</guid>
+            <description>The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]. → Read original article...</description>
         </item>
 </channel>
 </rss>
