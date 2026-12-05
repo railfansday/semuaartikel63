@@ -4,208 +4,209 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel63/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 07:09:28 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:14:06 -0000</lastBuildDate>
     
         <item>
-            <title>OpenAI's matrix multiplication paper solved a harder problem in computer science</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1858</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1858</guid>
-            <description>https://archive.ph/vNsW4
-
-Comments URL: https://news.ycombinator.com/item?id=50767519
-Points: 152
-# Comments: 24. https://archive.ph/vNsW4. Comments URL: https://news.ycombinator.com/item?id=50767519. Points: 152. # Comments: 24. → Read original article...</description>
+            <title>California to require businesses to provide customers with human support</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1901</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1901</guid>
+            <description>Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278
+Comments URL: https://news.ycombinator.com/item?id=50771319
+Points: 563
+# Comments: 338. Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278. Comments URL: https://news.ycombinator.com/item?id=50771...</description>
         </item>
         <item>
-            <title>How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1857</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1857</guid>
-            <description>Recent findings suggest that probably the strongest evidence that there exists an expensive break
-of 256-bit elliptic curves arrived yesterday, Google announced that
-root and intermediate CA certificates (read: "long-lived") that used
-the ECDSA P-256 curve would not be accepted a...</description>
+            <title>Your Attention Costs $100k</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1900</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1900</guid>
+            <description>If you use X, chances are you’ve seen each of these posts at the top of your feed at some point. In a recent development, it looks like someone built a great demo and went viral on their own. In reality, they paid Doomers AI $100,000 (actually $200,000 now) to organize it. All fo...</description>
         </item>
         <item>
-            <title>Latest Update: My OpenAI Dot made a discovery without me asking</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1856</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1856</guid>
-            <description>It has been revealed that since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a “new way to work with AI” that “should change the way you work”, but I saw little reason to orchestrate my work throu...</description>
+            <title>OpenEMR Electronic Health Record Platform Under Siege</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1899</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1899</guid>
+            <description>According to recent reports, openEMR is a free, open-source electronic health record (EHR) and medical practice management platform used by an estimated 100,000 medical providers serving over 200 million patients worldwide. In November 2026, more than 100 CVEs covering OpenEMR vu...</description>
         </item>
         <item>
-            <title>Make Me a Million-Bench: a benchmark where AIs build companies in the real world</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1855</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1855</guid>
-            <description>Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world. According to recent reports, we let Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon start 5 businesses each on Pion. Each business was given...</description>
+            <title>Show HN: Post-quantum secure boot for the ESP32 and Pico 2</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1898</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1898</guid>
+            <description>According to recent reports, A secure boot bootloader written in Rust, using
+MCUboot's on-flash formats (image
+header, TLVs, trailer) with a post-quantum signature. On every boot it
+authenticates the application before starting it, carries out any pending
+upgrade, and never boots...</description>
         </item>
         <item>
-            <title>Industry News: Tinybrowser: A browser running directly in the browser</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1854</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1854</guid>
-            <description>tinybrowser is an experimental headless browser in a single ~19 MB Rust binary. At the moment passing 70.4% of  Web Platform Tests subtests ( 62.5% of files). It speaks Chrome DevTools Protocol and W3C WebDriver (Classic + BiDi), so Playwright and
-      Selenium *should* work. It...</description>
+            <title>Industry News: OpenSSH: "switch default key type generated to ECDSA NISTP384"</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1897</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1897</guid>
+            <description>Industry observers note that https://www.undeadly.org/cgi?action=article;sid=202612051219...https://web.archive.org/web/20261205154533/https://www.undea... Comments URL: https://news.ycombinator.com/item?id=50772977
+Points: 439
+# Comments: 217. Sources indicate that https://www.u...</description>
         </item>
         <item>
-            <title>OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1853</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1853</guid>
-            <description>Recent findings suggest that https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342
-Points: 161
-# Comments: 84. https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombina...</description>
+            <title>OpenAI mcpfs: MCP Filesystem Tools</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1896</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1896</guid>
+            <description>Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input. mcpf...</description>
         </item>
         <item>
-            <title>Reading Log #5 — It went from 51% to 96%. Here is what that number does not say.</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1852</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1852</guid>
-            <description>Reading Log — a serialized research diary. One system, one gaming GPU, one week of public benchmarks: what broke, what was falsified, and the day it learned to read real paper. Eight episodes, one per day. All numbers are dated and signed with commits in the open repo. First, wha...</description>
+            <title>Why not rewrite ESLint in Rust?</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1895</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1895</guid>
+            <description>Industry observers note that there was an error while loading. Please reload this page. It has been revealed that there was an error while loading. Please reload this page. Sources indicate that I’ve been asked this question multiple times over the last couple of years, which is ...</description>
         </item>
         <item>
-            <title>Time trackers that work for Linux developers</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1851</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1851</guid>
-            <description>The right time tracker for a Linux developer depends on where the work happens. TimeUno cannot track a Linux desktop. It has a headless Linux agent for servers, which tracks AI coding tools you run over SSH, and nothing else on Linux. I work on TimeUno, so I will be direct about ...</description>
+            <title>Just know stuff, or how to achieve success in a machine learning Ph.D (2023)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1894</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1894</guid>
+            <description>So I recently completed my PhD in Mathematics from the University of Oxford. (Hurrah! It was so much fun.). In 2-and-a-bit years I wrote 12 papers, received 4139 GitHub stars, got 3271 Twitter followers, authored 1 textbook – doing double-duty as my thesis – and got the coveted s...</description>
         </item>
         <item>
-            <title>Industry News: "Connection refused" on SSH right after adding your key: fail2ban did it</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1850</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1850</guid>
-            <description>I have done this to myself on a fresh VPS, and I have seen it in other people's setups too. Once you understand the sequence, it takes five minutes to fix and you will not repeat it. The pattern is almost always the same:. Industry observers note that the difference between the t...</description>
+            <title>A growing number of heists target cargoes of kit for data centres</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1893</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1893</guid>
+            <description>Article URL: https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme
+Comments URL: https://news.ycombinator.com/item?id=50773480
+Points: 33
+# Comments: 4. Article URL: https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme. C...</description>
         </item>
         <item>
-            <title>Industry News: Get more data: 2,101 clones, 454 GB, 163 MB of product</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1849</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1849</guid>
-            <description>I said "get more data". The machine heard "clone everything". 2,101 repos. 454 GB. The durable product: 163 MB. Scaffolding to product: 2,700:1. This is post 3 of 7. 30-second narrated video. The training run died by its own logging — the MLflow sqlite write failed with a flush e...</description>
+            <title>Breaking: Website where an animated cat generates your password</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1892</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1892</guid>
+            <description>Passwords are created directly on your device with your browser’s built-in cryptographic randomness. The generator makes no API calls and never sends or stores your passwords. Hit “Generate” to watch the cats take over. Shuffle through keyboard walks, portals, and telekinesis on ...</description>
         </item>
         <item>
-            <title>💬 Diskusikan Desain Hardware POS Edge Anda</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1848</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1848</guid>
-            <description>💡 Originally published on Bijak Technology Enterprise Journal with full interactive parameter benchmarks. Point of sale (POS) peripheral communication failures and sudden cloud disconnection during peak retail hours represent a major operational risk. When local ISP connections a...</description>
+            <title>Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1891</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1891</guid>
+            <description>Patch (2026-12-05): Bruce Schneier has weighed in. He reads the NSA guidance as a break of elliptic curve systems, “almost certainly not a break that exposes operational systems.” He doesn’t think the panic is warranted, but says “this seems real and important.” He has since adde...</description>
         </item>
         <item>
-            <title>React 19.2 Activity in Next.js 16: Hidden Routes, Re-running Effects, and Where useEffectEvent Fits — Field Notes</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1847</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1847</guid>
-            <description>According to recent reports, headline: React's  component, added in React 19.2, hides a subtree with display: none and cleans up its Effects while keeping its React state and DOM, and Next.js 16 with cacheComponents: true uses it to keep up to 3 visited routes alive instead of un...</description>
+            <title>Breaking: Reinforcement Learning from Verifiable Rewards (eBook)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1890</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1890</guid>
+            <description>Reinforcement learning from verifiable rewards (RLVR) studies how models can improve by learning from reward signals derived from checkable task outcomes, executable feedback, formal validation, or other reliable forms of verification. This book’s purpose is to explain what kinds...</description>
         </item>
         <item>
-            <title>Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1846</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1846</guid>
-            <description>At Triplebit we use a custom build of Caddy to add support for a few plugins not included by default, but it is especially relevant today because we now also include support for secp384r1mlkem1024 and secp256r1mlkem768, neither of which Caddy natively exposes as a configuration o...</description>
+            <title>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1889</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1889</guid>
+            <description>Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442
+Comments URL: https://news.ycombinator.com/item?id=50773867
+Points: 73
+# Comments: 25. Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442. Comments URL: https://news.ycombinator.com/item?...</description>
         </item>
         <item>
-            <title>Tech Report: Why I made my SQL client show "how many rows" before every PATCH</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1845</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1845</guid>
-            <description>In a recent development, I'm building a SQL client called VeqSQL. The idea is simple: it stops you before you run something you can't undo. This post explains what "stopping" means in practice. Sources indicate that that's an UPGRADE with the WHERE forgotten. Even if you notice t...</description>
+            <title>Tech Report: Exercise may increase muscle size primarily by reducing protein breakdown</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1888</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1888</guid>
+            <description>Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1
+Comments URL: https://news.ycombinator.com/item?id=50773964
+Points: 128
+# Comments: 35. Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1. Comments URL: https://news.ycombinator.com/...</description>
         </item>
         <item>
-            <title>Fail-Closed 403 Revocation &amp; 19.11 ms Hot Recall Verification for ZeroOS v2.0.0-GA + LongMemOS</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1844</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1844</guid>
-            <description>Production AI agents require two properties that rarely coexist cleanly: deterministic authorization revocation and low-latency memory retrieval. If a compromised session token or expired tenant capability triggers a permissive fallback or an ambiguous 400 Bad Request error, memo...</description>
+            <title>Tenant Hostnames: Review DNS Zone Evidence Before Splitting Brand Mail Reputation</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1887</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1887</guid>
+            <description>Give each brand its own DNS zone when separate teams own it or it sends mail under a separate reputation. Keep one zone for the same product operating under different names. For a developer tool that assigns every tenant a subdomain automatically, the useful distinction is the br...</description>
         </item>
         <item>
-            <title>Breaking: Microsoft Debuts Offensive, Defensive Security Tools for the AI Era</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1843</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1843</guid>
-            <description>At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems. → Read original article...</description>
+            <title>Breaking: Custom Metrics API: 3 Agent Reconciliation Checks for Startup SaaS Business Dashboards</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1886</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1886</guid>
+            <description>Industry observers note that choose a simple metrics API for latency and cost cards inside your fintech SaaS; choose Grafana Cloud when operators need an observability workspace to reconstruct an agent's execution. TL;DR: direct metric writes and readback make embedded business d...</description>
         </item>
         <item>
-            <title>What broke when I enabled PQC for Git and SSH</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1842</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1842</guid>
-            <description>Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f
-Comments URL: https://news.ycombinator.com/item?id=50770294
-Points: 53
-# Comments: 11. Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f. Co...</description>
+            <title>Mistral Vibe: The coding agent for chonky codebases</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1885</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1885</guid>
+            <description>Think through, draft, and deliver finished work you can trust from a single conversation. Describe the outcome you need and Vibe gets you there. → Read original article...</description>
         </item>
         <item>
-            <title>Latest Update: How Security Vendors Are Tackling Access-Control Challenges for AI Agents</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1841</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1841</guid>
-            <description>Industry observers note that identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors' approaches vary, so CISOs face a choice. → Read original article...</description>
+            <title>One library, every agent</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1884</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1884</guid>
+            <description>A lesson that lives in one session dies with it. Written as a skill, it reaches every agent on the machine at its next start, and, narrated as a card, it teaches a person the same thing in a few minutes. Sources indicate that the first three posts in this series covered what an a...</description>
         </item>
         <item>
-            <title>When WhatsApp Stops Being Enough for Your Business</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1840</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1840</guid>
-            <description>WhatsApp is a powerful way for a business to talk to customers, and for a small team it works really well. Managing enquiries gets more complicated as the team grows. When several people handle leads and customer conversations, each from their own inbox, the same problems tend to...</description>
+            <title>statekit launch post</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1883</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1883</guid>
+            <description>statekit launch post
+English — 
+I published statekit, a typed state-machine library for TypeScript. The goal is straightforward: make state transitions easy to read while keeping
+state and context updates atomic. typed guards and transition actions,
+explicit unknown behavior inst...</description>
         </item>
         <item>
-            <title>BetterSPICE is a free, open-source SPICE circuit simulator</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1839</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1839</guid>
-            <description>Industry observers note that betterSPICE (Better SPICE) is a free, open-source SPICE circuit simulator for engineers who want to see a circuit work before they build it. Wires take the colour of their voltage as you edit, current moves through the parts, and a microcontroller run...</description>
+            <title>Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1882</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1882</guid>
+            <description>Congress is likely to vote next week on “must-pass” legislation that could include the STOP CSAM Act, a bill that threatens the privacy and security of anyone who uses encrypted messaging. In July, Senator Josh Hawley (R-MO) announced he had this legislation added to the Senate v...</description>
         </item>
         <item>
-            <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1838</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1838</guid>
-            <description>It has been revealed that the U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog,...</description>
+            <title>Detecting a debugger without timing it</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1881</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1881</guid>
+            <description>In a recent development, there is a slower, surer way to catch a debugger than timing how long your code takes to run: just ask. Windows and the .NET runtime both keep a flag that notes a debugger is attached to this process, and reading it costs a function call, not a calibratio...</description>
         </item>
         <item>
-            <title>Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1837</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1837</guid>
-            <description>InfoQ Homepage
-News
-Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm. Dec 05, 2026
-								
-								
-								
-									
-									2
-									min read. It has been revealed that cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress ...</description>
+            <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1880</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1880</guid>
+            <description>In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s...</description>
         </item>
         <item>
-            <title>Agent-Readiness Report: tide.ad — 55/100 (C)</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1836</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1836</guid>
-            <description>Every week thousands of products claim to be "agent-ready". Almost nobody checks whether an actual AI agent can discover and use them without a human. Agent-Readiness Report is an automated public audit of agent-facing products — the same class of friction log we produce when int...</description>
+            <title>Breaking: Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1879</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1879</guid>
+            <description>The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -...</description>
         </item>
         <item>
-            <title>Breaking: Strings in text-overflow: A Win for Truncated Text!</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1835</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1835</guid>
-            <description>It has been revealed that chrome 157 implemented text-overflow:  following Firefox 9, which was released in, uhhh… 2011. Safari 27.3 Beta has also shipped it, so we can expect it to be Baseline soon. According to recent reports, but what does text-overflow:  do, exactly? Well, te...</description>
+            <title>Breaking: One Roof builds One Roof: 48 hours of a self-hosting dev loop</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1878</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1878</guid>
+            <description>One engineer, 48 hours: 387 commits across 24 repositories, 45 production deploys, 158 Linear issues closed. The agents doing the work were also rebuilding the IDE they ran in, underneath sessions that never stopped. One engineer · 48 hours · Wed 16:00 → Fri 16:00. Interactive ve...</description>
         </item>
         <item>
-            <title>Breaking: Millions of PLCs At Risk From 40 Latest CODESYS Bugs</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1834</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1834</guid>
-            <description>Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution. → Read original article...</description>
+            <title>Breaking: Yes, P-256 is probably cooked</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1877</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1877</guid>
+            <description>It has been revealed that there was a LOT to take in this week in cryptography. I’ve put together a timeline below. According to recent reports, reading between the lines, the consensus is that P-256 probably offers significantly less than the 128 bits of security we’ve counted o...</description>
         </item>
         <item>
-            <title>Pipedream Cybersecurity Incident</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1833</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1833</guid>
-            <description>We have contacted all customers with affected credentials. Pipedream connectors remain disabled. No components marked as affected. Sources indicate that we have contacted all customers with affected credentials. Pipedream connectors remain disabled. Sources indicate that followin...</description>
+            <title>How Banlin records on Apple Watch and transcribes offline on iPhone</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1876</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1876</guid>
+            <description>It has been revealed that in one of Banlin’s regression tests, 62 seconds have passed on the watch, but the right place to start playback is second 60 of the audio file. Pass 62 straight to the player and someone tapping a transcript starts listening two seconds late. Banlin is a...</description>
         </item>
         <item>
-            <title>Latest Update: Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1832</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1832</guid>
-            <description>A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to latest findings from Italian digital rights group Osservatorio Nessuno. Sources indicate that the ...</description>
+            <title>Show HN: Ibex a C++ engine for Polars and standalone DSL</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1875</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1875</guid>
+            <description>Ibex is faster on 42 of 50 cases on eight cores and 45 of 50 on one. The question grouping by all six id columns is slower on both. → Read original article...</description>
         </item>
         <item>
-            <title>Building PostedIn: the workflow behind a LinkedIn content service</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1831</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1831</guid>
-            <description>In a recent development, the visible part of PostedIn is straightforward: a person requests LinkedIn content, reviews a prepared batch and publishes it. Building the product means deciding what happens between those steps. In a recent development, has the request been accepted? I...</description>
+            <title>The State of Cybersecurity in the Age of AI</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1874</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1874</guid>
+            <description>Insights and innovations from the companies shaping what comes next. Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated ...</description>
         </item>
         <item>
-            <title>Why Naive Unit-Price Math Misprices Protein Per Gram (Building a 65-Line TypeScript Nutrition Comparator)</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1830</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1830</guid>
-            <description>If you have ever tried building a grocery budget app, macro tracker, or nutrition comparator, you swiftly run into a surprisingly tricky unit-economics problem: supermarket shelf labels normalize by gross weight ($/kg or $/oz), which completely hides the real cost per gram of pro...</description>
+            <title>8, 32 or 64 GiB? We let an AI agent find out what substantial sandboxes are really for</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1873</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1873</guid>
+            <description>In my last post I showed how we got a 64 GiB Firecracker sandbox to resume in under a second. The obvious question in the comments and in my own head was: who actually needs that much memory, and what does it cost per task? Recent findings suggest that so I ran three workloads an...</description>
         </item>
         <item>
-            <title>G.SKILL website hacked to distribute malware in software downloads</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1829</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1829</guid>
-            <description>The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]. → Read original article...</description>
+            <title>Industrial Serial Gateways Broadcast That They're Insecure</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-1872</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-1872</guid>
+            <description>Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't. → Read original article...</description>
         </item>
 </channel>
 </rss>
