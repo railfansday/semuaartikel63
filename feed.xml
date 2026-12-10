@@ -4,226 +4,231 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel63/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 20:27:06 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:02:20 -0000</lastBuildDate>
     
         <item>
-            <title>What are OnlyFans creators really selling?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2241</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2241</guid>
-            <description>Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling
-Comments URL: https://news.ycombinator.com/item?id=50814242
-Points: 118
-# Comments: 270. Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really...</description>
+            <title>GPUI Has Its Own Repository</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2310</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2310</guid>
+            <description>Industry observers note that I have a complicated relationship with Electron. I helped create it while we were building Atom, and it let a small team ship a desktop app on three platforms using technology everyone already knew. It also put a ceiling on how good that app could eve...</description>
         </item>
         <item>
-            <title>Anneal – Formal verification for Rust programs in Lean 4</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2240</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2240</guid>
-            <description>Industry observers note that anneal is a formal verifier for Rust. As the Rust aphorism goes, if it compiles,
-it works. Anneal is built to extend this aphorism beyond safe Rust (to unsafe Rust)
-and beyond memory safety (to other safety or correctness properties). According to rec...</description>
+            <title>.NET Framework flaw lets unauthenticated attackers run code</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2309</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2309</guid>
+            <description>Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce
+Comments URL: https://news.ycombinator.com/item?id=50828804
+Points: 281
+# Comments: 109. Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce. Comments URL: https://...</description>
         </item>
         <item>
-            <title>Industry News: Building a networking switch ASIC chip</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2239</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2239</guid>
-            <description>Well that was a ride, where do I start ? I am currently on a quest to build some open source networking equipment with the final boss being a full router. There are a lot of very valuable and less complex pieces of hardware on the way that also need building, one of them being th...</description>
+            <title>After Oakland installed classroom air purifiers, kids missed less school</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2308</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2308</guid>
+            <description>Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/
+Comments URL: https://news.ycombinator.com/item?id=50828982
+Points: 659
+# Comments: 310. Article URL: https://oaklandside.org/2026/12/04/after-oakland-installe...</description>
         </item>
         <item>
-            <title>Kodak Revives Microfilm for Long-Term Records Preservation</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2238</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2238</guid>
-            <description>Eastman Kodak Company (NYSE: KODK) today revealed its return to microfilm manufacturing as organizations adopt hybrid strategies that pair analog and digital storage to further protect their digital archives against cyberattacks and data loss. The newly formulated, full range of ...</description>
+            <title>Olo – A whole desktop for Linux, in the spirit of BeOS</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2307</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2307</guid>
+            <description>Article URL: https://olo-desktop.com/
+Comments URL: https://news.ycombinator.com/item?id=50829167
+Points: 492
+# Comments: 232. Article URL: https://olo-desktop.com/. Comments URL: https://news.ycombinator.com/item?id=50829167. Points: 492. # Comments: 232. → Read original article...</description>
         </item>
         <item>
-            <title>The Intel 8087 chip: logarithm algorithms</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2237</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2237</guid>
-            <description>Recent findings suggest that in 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to
-the 8086 microprocessor that powered the IBM PC and other systems. The 8087 was highly desirable for numerical applications such as CAD and spreadsheets because
-it sped u...</description>
+            <title>Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2306</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2306</guid>
+            <description>A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is ...</description>
         </item>
         <item>
-            <title>We Are All Playable Characters</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2236</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2236</guid>
-            <description>Sources indicate that as a fresh freshman in an undergrad co-op, Bee, the protagonist of Tony Tulathimutte’s novella “Main Character,” makes things difficult for everyone at the first house meeting. Bee refuses to specify their ethnic background, rejects all pronouns and gender l...</description>
+            <title>Industry News: Oil Wells Hidden in Plain Sight in L.A</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2305</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2305</guid>
+            <description>Is that an office building? Nope. Oil wells are hidden all over Los Angeles, some more cleverly than others. From the so-called Tower of Hope to a facade designed to look like a synagogue, here are a handful of spots where black gold is being pumped to the surface. Industry obser...</description>
         </item>
         <item>
-            <title>Ask HN: What are the best resources/examples for writing well?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2235</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2235</guid>
-            <description>Search is no longer useful, assuming it hasn't been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poisons them towards the same problems.For anyone that doesn't want to write like Claude, and needs to be abl...</description>
+            <title>Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2304</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2304</guid>
+            <description>An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the...</description>
         </item>
         <item>
-            <title>Quantum attacks on ECC within the block times of most cryptocurrencies</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2234</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2234</guid>
-            <description>Article URL: https://arxiv.org/abs/2612.13694
-Comments URL: https://news.ycombinator.com/item?id=50821821
-Points: 94
-# Comments: 90. Article URL: https://arxiv.org/abs/2612.13694. Comments URL: https://news.ycombinator.com/item?id=50821821. Points: 94. # Comments: 90. → Read orig...</description>
+            <title>Meta's Universal Brain Model: one encoder for five brain devices, 113k hours</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2303</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2303</guid>
+            <description>One model for every device: recordings of the human brain from EEG, MEG, iEEG, fMRI and fNIRS (pretraining hours per device) are cut into tokens that one model reads, then adapted to the 74 tasks of NeuralBench, grouped by domain. Benchmark: mean over each device's tasks of each ...</description>
         </item>
         <item>
-            <title>SwiftCrossUI</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2233</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2233</guid>
-            <description>A SwiftUI-style framework for building native apps in Swift. Write your
-      UI once and run it on macOS, Linux, Windows, iOS, Android and tvOS. MusicPlayerExample on macOS and iOS. MusicPlayerExample on iOS and Android. In a recent development, same App, Scene and View structur...</description>
+            <title>Run iOS 27 as an App on Android</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2302</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2302</guid>
+            <description>According to recent reports, run unmodified iOS natively on Android, inside an ordinary app. No flashing. No root. No CPU emulation. Website ·
+  Download APK ·
+  Demo Video ·
+  Known Issues ·
+  Discussions. It has been revealed that iDroid runs an unmodified iOS system on Android...</description>
         </item>
         <item>
-            <title>Theta – A foundation model trained on neural network weights directly</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2232</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2232</guid>
-            <description>Theta is the first-of-its-kind foundation model trained on neural network weights directly. It is the first step toward a new paradigm for training, adapting, and using AI at inference. Theta builds on Weight Space Learning , the machine learning research area that treats network...</description>
+            <title>Simplefold2: Efficient Biomolecular Co-Folding with Transformers</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2301</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2301</guid>
+            <description>According to recent reports, simpleFold2 is a flow-matching model for biomolecular co-folding built exclusively from general-purpose transformers. It generates the all-atom structure with standard transformer blocks, without the pair representations, triangle updates, deep MSA en...</description>
         </item>
         <item>
-            <title>Accordion Icons: Which Work Best?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2231</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2231</guid>
-            <description>In a recent development, vitaly Friedman loves beautiful content and doesn’t like to give in easily. When he is not writing, he’s most probably running front-end &amp; UX …
+            <title>Latest Update: Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2300</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2300</guid>
+            <description>According to recent reports, I had six bricked Google WiFi pucks. Claude was sure five of them needed a $30 SPI programmer and an older coreboot that nobody publishes. I was poking around the open case looking for any other angle when, channeling my former engadget-reading i-void...</description>
+        </item>
+        <item>
+            <title>Stolen ebike recovery, the FLIT way</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2299</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2299</guid>
+            <description>Every cyclist knows that sinking feeling of returning to a lamppost to find nothing left but a severed bike lock. With underfunded and understaffed police forces, bike theft sometimes feels less like a crime and more like an inevitable tax on urban life. It is seen as an inconven...</description>
+        </item>
+        <item>
+            <title>Apple tests locking iPhone apps over missed device payments</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2298</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2298</guid>
+            <description>Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/
+Comments URL: https://news.ycombinator.com/item?id=50835942
+Points: 106
+# Comments: 68. Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/. Com...</description>
+        </item>
+        <item>
+            <title>Why Postgres synchronous replication doesn't have to cost 3x</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2297</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2297</guid>
+            <description>Synchronous HA with one standby is now in public beta for ClickHouse Managed Postgres. Zero-data-loss Postgres across availability zones usually means paying for three full servers; with this option, you need only a primary and one standby. It provides the durability and availabi...</description>
+        </item>
+        <item>
+            <title>Latest Update: Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2296</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2296</guid>
+            <description>According to recent reports, on January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1Â in Belgium, as a result of a recent court order directed at online infringement. On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolo...</description>
+        </item>
+        <item>
+            <title>Danish nonprofit Facebook alternative passed its two-year user goal in two days</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2295</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2295</guid>
+            <description>Industry observers note that theta, a nonprofit Danish social network built as an alternative to Facebook, had 86,000 people two days after it went live, the Danish news agency Ritzau reported, more than the 50,000 its operator had set as the goal for the end of 2028. Ritzau gave...</description>
+        </item>
+        <item>
+            <title>GitHub Sponsors took a $1k fee on a $1k donation</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2294</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2294</guid>
+            <description>Recent findings suggest that A bit over 2 years after launching, OpenFreeMap grew to 219 million (!) monthly unique visitors, serving 2 PB (!) of data each month. But this is not why Iâm writing today, Iâll be sharing more about those stats soon! OpenFreeMapâs single donati...</description>
+        </item>
+        <item>
+            <title>Unpatched Critical Vulnerabilities in Orjson</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2293</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2293</guid>
+            <description>Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnera...</description>
+        </item>
+        <item>
+            <title>Programming Vehicles in Games</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2292</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2292</guid>
+            <description>From my talk at the Better Software Conference on July the 13th, 2025. Watch the video of the talk here:. A Conceptual Model of Vehicle Simulation. Implementing the engine and drivetrain: From Curve to Code. Combining the longitudinal and lateral components. It has been revealed ...</description>
+        </item>
+        <item>
+            <title>The Bull And Bear Case For Digital Design In The Age Of AI</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2291</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2291</guid>
+            <description>Recent findings suggest that andy is a design founder turned startup investor and coach. He loves speaking at conferences like Smashing Conf and is a founding member of the Adobe Design …
 More about
-Vitaly ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. In a recent development, so what ...</description>
+Andy ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. It has been reve...</description>
         </item>
         <item>
-            <title>Anthropic Bans Use of Claude AI to Develop Newly introduced Attacks on Widely Used Cryptography</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2230</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2230</guid>
-            <description>Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. "Starting today, our Usage Policy will prohibit using Claude to develo...</description>
-        </item>
-        <item>
-            <title>Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2229</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2229</guid>
-            <description>Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Ma...</description>
-        </item>
-        <item>
-            <title>A Spark Of Color In November’s Gray (2026 Wallpapers Edition)</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2228</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2228</guid>
-            <description>According to recent reports, cosima has been an editor at SmashingMag since 2013. Whenever she’s not writing articles for the weekly Smashing Newsletter, she’s probably working on a …
+            <title>Small Joys And Major Adventures (August 2026 Wallpapers Edition)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2290</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2290</guid>
+            <description>Industry observers note that cosima has been an editor at SmashingMag since 2013. Whenever she’s not writing articles for the weekly Smashing Newsletter, she’s probably working on a …
 More about
-Cosima ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. In a recent develo...</description>
+Cosima ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. Everybody loves a ...</description>
         </item>
         <item>
-            <title>Tech Report: Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2227</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2227</guid>
-            <description>Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 1...</description>
-        </item>
-        <item>
-            <title>HashiCorp has identified unauthorized access to HCP Terraform</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2226</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2226</guid>
-            <description>Bulletin ID: HCSEC-2026-64
-Publication Date: December 7, 2026
-Updated Date: December 9, 2026. HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS). An investigation is underway in accordance with o...</description>
-        </item>
-        <item>
-            <title>Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2225</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2225</guid>
-            <description>A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748...</description>
-        </item>
-        <item>
-            <title>Anthropic tries to block Claude from being used to crack security systems</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2224</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2224</guid>
-            <description>Artificial intelligence (AI) giant Anthropic has declared safety measures to try to stop its Claude models from being used to find ways to break into crucial digital security systems. Anthropic and rival OpenAI have both recently warned that AI could be used to target newly disco...</description>
-        </item>
-        <item>
-            <title>Modern CSS Might Make Your Front-End More Complex</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2223</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2223</guid>
-            <description>Gabriel is a front-end developer and technical writer. He specializes in HTML, CSS, JavaScript, React, Vue, TailwindCSS, and BootStrap, with a track record of …
+            <title>Breaking: How Baseline Can Help You Ship Less JavaScript</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2289</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2289</guid>
+            <description>Jad is an independent JavaScript &amp; Web Performance consultant and educator who has trained developers worldwide through online platforms, in-person …
 More about
-Gabriel ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. Recent findings suggest that have you ev...</description>
+Jad ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. In a recent development, most of us install a dependenc...</description>
         </item>
         <item>
-            <title>Breaking: IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2222</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2222</guid>
-            <description>A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's c...</description>
+            <title>Industry News: Qwen-SVG</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2288</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2288</guid>
+            <description>🏠 Homepage  | 
+  📝 Blog  | 
+  📄 Paper. A central challenge in multimodal intelligence is semantic alignment across modalities. Language conveys explicit meaning through symbols, vision records changes in space and time as pixels, and audio captures acoustic dynamics as waveforms....</description>
         </item>
         <item>
-            <title>Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2221</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2221</guid>
+            <title>Building Tactile UX: Honoring Intentional Design With Lottie</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2287</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2287</guid>
+            <description>With over 14 years of experience and deep expertise in API development, third-party tool integration, and scalable software solutions, Alexey specializes in …
+More about
+Alexey ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. This article has been kindly supported by o...</description>
+        </item>
+        <item>
+            <title>Industry News: Latest EU Guidelines For AI Labelling</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2286</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2286</guid>
+            <description>Sources indicate that vitaly Friedman loves beautiful content and doesn’t like to give in easily. When he is not writing, he’s most probably running front-end &amp; UX …
+More about
+Vitaly ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. There’s been a lot of confusion and ...</description>
+        </item>
+        <item>
+            <title>Cloudflare Lets Websites Expose a Search Endpoint for AI Agents</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2285</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2285</guid>
             <description>InfoQ Homepage
 News
-Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety. Dec 09, 2026
+Cloudflare Lets Websites Expose a Search Endpoint for AI Agents. Dec 10, 2026
 								
 								
 								
 									
-									2
-									min read. Laravel, the widely adopted PHP web framework created by Taylor Otwell, has released Laravel for Rust in...</description>
+									4
+									min read. Cloudflare has introduced Search for Agents, a feature that indexes a website with its AI Search service and serves...</description>
         </item>
         <item>
-            <title>Breaking: Solitaire shows ads on Windows 11, charges $19.99 a year to remove them</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2220</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2220</guid>
-            <description>According to recent reports, I’ve always thought of Solitaire as one of the games I open when I have some time to kill. So I got curious and, frankly, a bit upset when I found it now had a subscription of its own. And yes, Microsoft Solitaire does indeed still show ads on Windows...</description>
+            <title>Timing Charts: A Blueprint For SMIL Animations</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2284</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2284</guid>
+            <description>Industry observers note that johan is a developer still amazed that tally marks on a thigh bone have led to the Internet. He wonders whether the inventors of movable type ever imagined that …
+More about
+Johan ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. In a recent...</description>
         </item>
         <item>
-            <title>Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2219</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2219</guid>
-            <description>Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. "The attackers ...</description>
+            <title>Why Your Website Should Never Stop Changing</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2283</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2283</guid>
+            <description>Pierre Burgy is the co-founder and CEO of Strapi, the leading open-source headless CMS, and co-founder of Fimo, a product incubated at Strapi that keeps …
+More about
+Pierre ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. Recent findings suggest that this article has b...</description>
         </item>
         <item>
-            <title>Breaking: Making Immersive LLM Chat Experiences More Accessible</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2218</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2218</guid>
-            <description>Eric is a Boston-based designer who helps create straightforward solutions that address a person’s practical, physical, cognitive, and emotional needs. More about
-Eric ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. I have had the privilege of helping to improve the a...</description>
+            <title>Rethinking Data Visualisation: A UX Approach To Dashboards That Actually Drives Decisions</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2282</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2282</guid>
+            <description>Sources indicate that meriem Benhabiles is a Designer specialising in User Experience, with over five years working in-house, agency-side, and independently. Her background in …
+More about
+Meriem ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. According to recent repo...</description>
         </item>
         <item>
-            <title>Tech Report: The internet needs fresh locks. Don't let NSA pick them</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2217</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2217</guid>
-            <description>Recent findings suggest that AI has just exposed cracks in the encryption that protects the internet, and companies and governments everywhere now have to replace it. Upgrading will cost a fortune, and as AI speeds up codebreaking, it won't be the last time. Choosing the stronges...</description>
-        </item>
-        <item>
-            <title>Latest Update: Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2216</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2216</guid>
-            <description>InfoQ Homepage
-Articles
-Turning Your Android App Into a Tool for AI Agents with AppFunctions. Dec 09, 2026
-								
-								
-								
-									
-									16
-									min read. According to recent reports, recently, I set a goal to lose weight. As part of the process, I used an AI ...</description>
-        </item>
-        <item>
-            <title>Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2215</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2215</guid>
-            <description>A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execu...</description>
-        </item>
-        <item>
-            <title>Proofs for Free</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2214</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2214</guid>
-            <description>Article URL: https://elm-lang.org/news/proofs-for-free
-Comments URL: https://news.ycombinator.com/item?id=50826406
-Points: 73
-# Comments: 16. Article URL: https://elm-lang.org/news/proofs-for-free. Comments URL: https://news.ycombinator.com/item?id=50826406. Points: 73. # Comment...</description>
-        </item>
-        <item>
-            <title>Industry News: Security Awareness Training Compliance in Texas: What IT Admins Actually</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2213</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2213</guid>
-            <description>If you manage IT for a Texas business under 250 employees, security awareness training compliance is probably landing on your desk from two directions at once: state law and your tech giant's cyber insurance application. They don't ask for the same things. Here's what each one ac...</description>
-        </item>
-        <item>
-            <title>Latest Update: Headless CMS architecture diagram (real design)</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2212</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2212</guid>
-            <description>Sources indicate that most headless CMS architecture diagrams are three generic boxes connected by arrows: Admin UI → API → Frontend. That diagram looks tidy in a slide deck and leaves out every hard question you actually face in production:. How do you guarantee a public website...</description>
+            <title>The Many Faces Of September (2026 Wallpapers Edition)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2281</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2281</guid>
+            <description>Cosima has been an editor at SmashingMag since 2013. Whenever she’s not writing articles for the weekly Smashing Newsletter, she’s probably working on a …
+More about
+Cosima ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. According to recent reports, for more than 15 y...</description>
         </item>
 </channel>
 </rss>
