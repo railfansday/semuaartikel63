@@ -4,8 +4,123 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel63/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 22:00:53 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:57:35 -0000</lastBuildDate>
     
+        <item>
+            <title>Breaking: Plugin performance monitoring on Paper, Spigot and Folia (without hurting TPS)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2502</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2502</guid>
+            <description>originally posted on pluginanalytics.dev. Plugin performance monitoring on a live Paper, Spigot or Folia server is two jobs: seeing the exceptions nobody pastes you, and seeing which of your methods eat the tick. Both have to stay on in production, and neither is allowed to move ...</description>
+        </item>
+        <item>
+            <title>Breaking: Bolt.new to GitHub: back up your project before anything breaks</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2501</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2501</guid>
+            <description>Recently a founder on the Bolt Discord asked me something I've now seen a few times: "I can see the GitHub icon in my project. Does that mean my code is backed up?". Short answer: no. That icon is just the button you use to start connecting GitHub. Until you've actually created a...</description>
+        </item>
+        <item>
+            <title>Automating FortiGate Captive Portal Login &amp; Cloudflare WARP Fixes</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2500</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2500</guid>
+            <description>If you've ever been on a university or office network behind a Fortinet FortiGate captive portal, you know the routine:. I got tired of dealing with this every day and wrote a small single-binary Go CLI and background daemon — forti (fortinet-auto-login) — that runs natively on m...</description>
+        </item>
+        <item>
+            <title>Industry News: deepbook-inspector — we open-sourced our BalanceManager sanity checker (MIT)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2499</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2499</guid>
+            <description>Selling source code has a trust problem: nobody wants to pay $100 for a
+  repo they can't preview. Fair. So we published the free counterpart of our
+  internal check script — rewritten on public SDKs only — at
+github.com/suikit/deepbook-inspector, MIT licensed. It is
+  the same c...</description>
+        </item>
+        <item>
+            <title>Atomic cancel+place — why your quotes get gamed between transactions</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2498</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2498</guid>
+            <description>It has been revealed that the naïve rebalance loop goes: tx1 calls cancel_all_orders,
+  tx2 places the fresh grid. Between those two checkpoints your old quotes are
+  committed-gone and the fresh ones are not yet live. Two things go wrong in that
+  window — and both hurt. It has ...</description>
+        </item>
+        <item>
+            <title>DeepBook V3 BalanceManager — free vs locked vs settled, and where your balance actually is</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2497</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2497</guid>
+            <description>In a recent development, your bot checks the wallet: 1,000 SUI ready. It places an order — abort,
+  insufficient balance. Or worse: orders fill, days pass, and the proceeds never
+  seem to come back. Both symptoms come from the same misunderstanding: on
+  DeepBook V3 your trading...</description>
+        </item>
+        <item>
+            <title>Sui deprecated public JSON-RPC — migrating payment verification to GraphQL</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2496</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2496</guid>
+            <description>SuiKit sells access to a DeepBook V3 bot kit. Payment is 100 USDC on Sui mainnet,
+  and a Telegram bot verifies the transaction digest on-chain before inviting the buyer
+  to the private repo. One day the verification started failing on every request with
+  the same message:. The...</description>
+        </item>
+        <item>
+            <title>Latest Update: Inside the kit — excerpts from the actual README</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2495</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2495</guid>
+            <description>Industry observers note that buyers get the full repository — README, docs, tests, and the strategy
+  spec. Instead of describing it second-hand, this post shows real excerpts
+  from the README.md that ships inside. Sections are trimmed for
+  length; nothing here is rewritten for...</description>
+        </item>
+        <item>
+            <title>Three days, two nights: a small bilingual test for an AI assistant</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2494</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2494</guid>
+            <description>A travel question from the private Ask Mo pilot makes a handy regression test. The dates stay fixed, the arithmetic fits on paper, and a single change in the prompt should change the answer. Start with two equivalent prompts in separate conversations. In a recent development, wri...</description>
+        </item>
+        <item>
+            <title>Latest Update: China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2493</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2493</guid>
+            <description>A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volex...</description>
+        </item>
+        <item>
+            <title>Position 9, zero clicks: rebuilding 50 templated pages after a tax law changed</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2492</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2492</guid>
+            <description>Position 9, zero clicks: rebuilding 50 
+A federal tax rule changed for 2026, which meant fifty state pages on a static site all had to answer a different question. The rewrite itself was a weekend of scripted edits. What took longer, and what I think is worth writing down, was ev...</description>
+        </item>
+        <item>
+            <title>Latest Update: "The Ugandan Bruce Lee: How I Built an AI Tutor from a Remote Village"</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2491</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2491</guid>
+            <description>Sources indicate that who am I? My name is Blessing Atusasibwe, but on the screen, I am known as Zhufu Long Bruslee 256. I am a 16-year-old software developer, a Senior 3 student at Ngezi King David High School in Kyenjojo, Uganda, and a practitioner of Jeet Kune Do. In a recent ...</description>
+        </item>
+        <item>
+            <title>Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2490</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2490</guid>
+            <description>InfoQ Homepage
+News
+Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch. Dec 13, 2026
+								
+								
+								
+									
+									3
+									min read. AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, pea...</description>
+        </item>
+        <item>
+            <title>Attackers Used Optimizely to A/B Test Malware on Top Websites</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2489</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2489</guid>
+            <description>At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out latest features. Experts say t...</description>
+        </item>
+        <item>
+            <title>I built a tiny robot that lives on your Android phone, with no game engine and no 3D assets</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2488</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2488</guid>
+            <description>It has been revealed that pipo is a small robot who lives in a room on your phone and gets on with his own day. He has traits, moods and memories, a pet called Nib, and a world that keeps moving while the app is closed. The app is free and offline-first, with no ads, no analytics...</description>
+        </item>
         <item>
             <title>Show HN: Building a peer to peer "internet"</title>
             <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2487</link>
@@ -117,109 +232,6 @@ Points: 12
             <description>1. Download the EPUB
 Select Kindle to download this article as an EPUB. 2. Send it to your Kindle
 Open Send to Kindle, sign in to your Amazon account, and upload the EPUB file. Send the file, then sync your Kindle or Kindle app to find it in your library. The front door is a shee...</description>
-        </item>
-        <item>
-            <title>Claude Ultra Initiative now only 10x Pro</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2472</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2472</guid>
-            <description>Limited usage every 5 hours and every week* Chat on web, desktop, and mobile Search the web, create files, and run code → Read original article...</description>
-        </item>
-        <item>
-            <title>Breaking: AI has cracked Russia's doomsday radio, the most famous numbers station</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2471</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2471</guid>
-            <description>A listener recorded the message below on 20 November 2023 at 19:40 Moscow time. Press play and each part lights up as it is read, or tap a part to see what it does. → Read original article...</description>
-        </item>
-        <item>
-            <title>Breaking: Zinc: An OCaml Bytecode CPU on FPGA</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2470</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2470</guid>
-            <description>In a recent development, I’ve had a Digilent Nexys A7-100T sitting in its box for a while. The reason it was still in the box is that I couldn’t think of what to do with it. LED counters, VGA, UARTs, soft RISC-V cores and retro CPUs on FPGAs are all well-trodden ground. I recentl...</description>
-        </item>
-        <item>
-            <title>OpenAI claims a proof of Schanuel's conjecture [pdf]</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2469</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2469</guid>
-            <description>Article URL: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf
-Comments URL: https://news.ycombinator.com/item?id=50869920
-Points: 8
-# Comments: 0. Article URL: https://github.com/openai/math/blob/main/preprints/Schanuels-conjectur...</description>
-        </item>
-        <item>
-            <title>Industry News: I found re-used images in Alzheimer's papers</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2468</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2468</guid>
-            <description>While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research. Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite...</description>
-        </item>
-        <item>
-            <title>AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2467</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2467</guid>
-            <description>InfoQ Homepage
-News
-AWS Debuts Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation. Dec 12, 2026
-								
-								
-								
-									
-									5
-									min read. AWS recently announced the general availability of Elastic Load Balancing for Envoy, a new lo...</description>
-        </item>
-        <item>
-            <title>Patch Node Now, Audit Your Remote Code, and Check Your Credentials</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2466</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2466</guid>
-            <description>Recent findings suggest that this week's matter is mostly about things that break quietly. Node.js shipped security patches across three LTS lines, a malicious Hugging Face repo indicated that trust_remote_code is an execution path with your credentials attached, and a vendor dis...</description>
-        </item>
-        <item>
-            <title>Breaking: Password Reset Email Deliverability in Node.js: Branded Template and Suppression Checks (and Inbox Placement)</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2465</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2465</guid>
-            <description>Industry observers note that short answer: make the evidence record the product boundary. For a gaming password reset that expires after 15 minutes, check suppression first, send one stable branded template, and retain the decision metadata without retaining the reset secret. The...</description>
-        </item>
-        <item>
-            <title>Online Cat Food Calculator: Building a Portion Tool on WSAVA Equations</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2464</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2464</guid>
-            <description>In a recent development, most cat portion tools start from a single RER formula and present one number. Building catfoodcalculator.online, I took a different approach: show a range, then convert. The tool is live here: catfoodcalculator.online — I run Deep Online Tools and built ...</description>
-        </item>
-        <item>
-            <title>Tech Report: Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2463</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2463</guid>
-            <description>Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators,...</description>
-        </item>
-        <item>
-            <title>Node.js 22 OTP Login Status Polling for Edtech SMS Verification Evidence</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2462</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2462</guid>
-            <description>An edtech OTP login provider without webhooks requires SMS status polling, app-level retry controls, and a separate verification decision before a generated report can be released as an email attachment. A successful send request cannot establish either that the student authentic...</description>
-        </item>
-        <item>
-            <title>Context Is a Budget, Not a Bucket: The Agent Architecture Lesson of 2026</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2461</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2461</guid>
-            <description>According to recent reports, A model should read its 10,000th token as carefully as its 100th. Chroma's July 2025 technical report tested 18 models, including GPT-4.1, Claude 4, Gemini 2.5 and Qwen3, and found that they do not. Accuracy fell as input length rose, even on delibera...</description>
-        </item>
-        <item>
-            <title>How BeeSchool was born 🐝</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2460</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2460</guid>
-            <description>It all started with this article by Necoz: If you had to build a website today, what would you build and why? I read it, I left a comment, and while I was writing it the idea came to me: BeeSchool. BeeSchool is a playground for anyone who wants to learn code by breaking it. Break...</description>
-        </item>
-        <item>
-            <title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2459</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2459</guid>
-            <description>Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server comp...</description>
-        </item>
-        <item>
-            <title>AI Sped Up The Build: How Can Accessibility Testing Keep Up?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2458</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2458</guid>
-            <description>Industry observers note that andrew Chung is Chief Product Officer at Level Access, a Leader in the first Gartner® Magic Quadrant™ for Digital Accessibility Platforms. Andrew leads the …
-More about
-Andrew ↬. Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks. According to re...</description>
         </item>
 </channel>
 </rss>
