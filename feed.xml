@@ -4,8 +4,165 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel63/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 00:06:09 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:30:25 -0000</lastBuildDate>
     
+        <item>
+            <title>Tech Report: AWS Announces New Continuum Capabilities to Boost AI Security</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2812</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2812</guid>
+            <description>At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises. → Read original article...</description>
+        </item>
+        <item>
+            <title>Tech Report: Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2811</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2811</guid>
+            <description>US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards. → Read original article...</description>
+        </item>
+        <item>
+            <title>Who's Responsible for the AI Agents Running in Your Network?</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2810</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2810</guid>
+            <description>If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy. → Read original article...</description>
+        </item>
+        <item>
+            <title>November's Outages Are a Resilience Wake-up Call</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2809</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2809</guid>
+            <description>From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades. → Read original article...</description>
+        </item>
+        <item>
+            <title>Lock down ffprobe for user uploads and video-from-URL imports</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2808</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2808</guid>
+            <description>Industry observers note that stock FFmpeg 6.1.1 already refuses the classic "playlist disguised as an MP4" tricks on local files. It opens back up when you (1) widen -protocol_whitelist to get HLS working, or (2) pass a user-supplied URL straight to FFmpeg: then a remote playlist...</description>
+        </item>
+        <item>
+            <title>Latest Update: Test which HLS player Chrome actually gives your viewers (native vs hls.js)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2807</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2807</guid>
+            <description>Since Chrome 142, video.canPlayType('application/vnd.apple.mpegurl') returns "maybe" in Chrome, so the classic "native first, hls.js second" check sends Chrome to its built-in HLS player. In my tests on Chromium 158 that path plays, but subtitle tracks vanish, alternate audio can...</description>
+        </item>
+        <item>
+            <title>Windscribe Is Leaving Canada</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2806</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2806</guid>
+            <description>Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/
+Comments URL: https://news.ycombinator.com/item?id=50926931
+Points: 227
+# Comments: 26. Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/. Comments URL: https://news.ycombinator.com/item?i...</description>
+        </item>
+        <item>
+            <title>Gali Gali Market Complete Guide: Controls, All 4 Modes, Rush 120s Combo Math &amp; No-APK Browser Safety</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2805</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2805</guid>
+            <description>If you have seen clips of the viral Indian street scooty browser game — often shared on Reels and X under nicknames like "Mummy Ki Purani Activa" or "Indian Street Scooty Simulator" — the game is Gali Gali Market, originally built by indie developer Dennison Bertram. Because the ...</description>
+        </item>
+        <item>
+            <title>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2804</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2804</guid>
+            <description>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe confirmed they are not complying and pulling...</description>
+        </item>
+        <item>
+            <title>Fix squashed video thumbnails in FFmpeg: a SAR-safe ingest step (and the divisible-by-2 error)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2803</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2803</guid>
+            <description>Recent findings suggest that files with non-square pixels (SAR ≠ 1:1) play correctly in , but FFmpeg frame grabs are written at storage size and browsers ignore the aspect metadata in JPEG/PNG, so thumbnails come out squashed. scale=-2:360 keeps the problem, scale=-1:… can crash ...</description>
+        </item>
+        <item>
+            <title>My warung agent promised refunds it could never pay — Sentry traces showed why</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2802</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2802</guid>
+            <description>Recent findings suggest that tokoSabar ("Patient Shop") is a WhatsApp-style reply agent for a small Indonesian neighborhood shop (warung). It answers stock, price, and delivery questions in casual Indonesian, using tools (check_stock, get_price, delivery_estimate) over a 60-SKU c...</description>
+        </item>
+        <item>
+            <title>Linux privilege escalation on every kernel from v4.20</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2801</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2801</guid>
+            <description>https://agus.red/DirtyWrap
+
+Comments URL: https://news.ycombinator.com/item?id=50928210
+Points: 241
+# Comments: 81. https://agus.red/DirtyWrap. Comments URL: https://news.ycombinator.com/item?id=50928210. Points: 241. # Comments: 81. → Read original article...</description>
+        </item>
+        <item>
+            <title>WooCommerce MCP: Connect to AI Assistants | Shiv Parmar</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2800</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2800</guid>
+            <description>Managing an e-commerce enterprise has historically required balancing fragmented dashboards, interpreting disconnected telemetry, and executing repetitive administrative workflows across inventory, fulfillment, and customer support. While generative artificial intelligence introd...</description>
+        </item>
+        <item>
+            <title>PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2799</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2799</guid>
+            <description>Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x
+Comments URL: https://news.ycombinator.com/item?id=50928992
+Points: 99
+# Comments: 12. Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x. Comments URL: https://news.ycombinator.com/item?id=509...</description>
+        </item>
+        <item>
+            <title>Latest Update: What 156 KB changed in a Blender SOG export</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2798</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2798</guid>
+            <description>It has been revealed that at flower height, two exports of the same garden looked almost identical. Subtracting the reference render told a different story. In a recent development, I cropped 500,000 splats down to 387,125 in Blender 5.3. Both SOG versions kept every point in the...</description>
+        </item>
+        <item>
+            <title>Tech Report: A woman buried in France 23k years ago carried Siberian DNA</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2797</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2797</guid>
+            <description>At the peak of the last glacial maximum – 25,000-20,000 years ago – ice sheets covered much of northern Europe, bordered by frozen tundra and arid steppe grasslands. Populations of hunter-gatherers that had lived in the north prior to this time were forced south. These human grou...</description>
+        </item>
+        <item>
+            <title>Keep an FFmpeg 24/7 HLS channel on air through restarts (and know when to stop DIY)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2796</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2796</guid>
+            <description>Sources indicate that A 24/7 "channel" built from ffmpeg -stream_loop -1 -f concat ... -f hls ends for every viewer whenever you restart it: FFmpeg appends #EXT-X-ENDLIST on a clean stop, and hls.js plays to the end and never resumes. A crash restarts segment numbering and the pl...</description>
+        </item>
+        <item>
+            <title>Condemn Alpöge and Anthropic's anti-scientific behavior</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2795</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2795</guid>
+            <description>Article URL: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/
+Comments URL: https://news.ycombinator.com/item?id=50930674
+Points: 17
+# Comments: 3. Article URL: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-an...</description>
+        </item>
+        <item>
+            <title>The delivery-app fee math nobody models: what a $14 dish really contributes</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2794</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2794</guid>
+            <description>Sources indicate that A restaurant's food cost is the number every operator knows: ingredients divided by menu price. It is also the number that quietly stops being useful the moment a dish leaves the dining room and goes out through a delivery app, because the commission is char...</description>
+        </item>
+        <item>
+            <title>AI Product Photos That Actually Sell: Start With One Real Photo</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2793</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2793</guid>
+            <description>Most product photos fail for a boring reason: the picture was invented instead of taken. It has been revealed that type "ceramic mug on a kitchen counter" into an image generator and you get a mug — just not your mug. The handle is different, the glaze is different, the size is w...</description>
+        </item>
+        <item>
+            <title>How to Rescue an Abandoned SaaS Codebase: A Developer's Recovery Guide</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2792</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2792</guid>
+            <description>An abandoned SaaS project doesn't always need to be rebuilt from scratch. Sometimes, the original developer leaves, documentation is missing, deployments stop working, and nobody fully understands the codebase. For founders, this can feel like losing months of work. But before st...</description>
+        </item>
+        <item>
+            <title>Latest Update: A Live Workspace Section: One Counter Drives a Log, Stages and a Preview (React + Motion)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2791</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2791</guid>
+            <description>In a recent development, most product sections describe the product. This one highlights it working: a project window where a live log scrolls, a site builds itself in the middle, and a list of stages ticks off on the side. The nice part is how little it takes. Three panes move t...</description>
+        </item>
+        <item>
+            <title>CTO of ‘RansomwareHelp’ Indicted for Wire Fraud</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2790</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2790</guid>
+            <description>The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the manufacturer was sim...</description>
+        </item>
+        <item>
+            <title>Tech Report: US Justice Department confirms cyberattack amid AI hacking wave</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2789</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2789</guid>
+            <description>The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]. → Read original article...</description>
+        </item>
         <item>
             <title>AI undermines decades of research on effective problem solving</title>
             <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2788</link>
@@ -51,170 +208,6 @@ based on your interests. → Read original article...</description>
 Comments URL: https://news.ycombinator.com/item?id=50924467
 Points: 121
 # Comments: 75. Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html. Comments URL: https://news.ycombina...</description>
-        </item>
-        <item>
-            <title>Tapping Don't Allow did not stop an app from accessing camera in iOS</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2782</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2782</guid>
-            <description>Tapping Don't Allow did not stop an app from receiving live camera frames. The PoC app sent the sourceToken of a camera source made for Apple's Measure app, and the camera daemon used Measure's permission instead. The PoC app is sandboxed, has no special entitlements, and its own...</description>
-        </item>
-        <item>
-            <title>Tech Report: ClickHouse: Add the `KDB` table engine and the `kdb` table function</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2781</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2781</guid>
-            <description>Sources indicate that there was an error while loading. Please reload this page. There was an error while loading. Please reload this page. According to recent reports, adds the KDB table engine and the kdb table function. They read and write the tables that kdb+ and KDB-X keep o...</description>
-        </item>
-        <item>
-            <title>Xorg-Server 26.1.0</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2780</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2780</guid>
-            <description>Previous message (by thread): [ANNOUNCE] xwayland 26.1.0
-
-Next message (by thread): [ANNOUNCE] libpciaccess 0.19.1
-
- Messages sorted by:
-[ date ]
-[ thread ]
-[ subject ]
-[ author ]
-
-
-
-
-I am pleased to announce the release of the X.Org Xservers 26.1.0! This contains all of the rema...</description>
-        </item>
-        <item>
-            <title>Upcoming Critical PHP Security Release</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2779</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2779</guid>
-            <description>The PHP security team introduces upcoming security releases
-        scheduled for Thursday, 17 December 2026, between 14:00 and
-        14:30 UTC. These releases are part of PHP’s regular four-week release cycle
-        and will address security vulnerabilities affecting all supp...</description>
-        </item>
-        <item>
-            <title>Tech Report: Own Your Phone Initiative</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2778</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2778</guid>
-            <description>Unconditional bootloader unlocking and relocking with custom keys on all hardware, without manufacturer permission or warranty loss. → Read original article...</description>
-        </item>
-        <item>
-            <title>Gemini Live 1 and Gemini Live Duplex 1</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2777</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2777</guid>
-            <description>According to recent reports, today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1. Built on a shared foundation of low-latency audio-visual dialogue, Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once, while Gemini Live 1 upgrade...</description>
-        </item>
-        <item>
-            <title>Tech Report: Evaluating AI agents on open-ended computer architecture design</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2776</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2776</guid>
-            <description>Article URL: https://arxiv.org/abs/2612.21142
-Comments URL: https://news.ycombinator.com/item?id=50925475
-Points: 10
-# Comments: 0. Article URL: https://arxiv.org/abs/2612.21142. Comments URL: https://news.ycombinator.com/item?id=50925475. Points: 10. # Comments: 0. → Read origin...</description>
-        </item>
-        <item>
-            <title>Muse Ember 1.1</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2775</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2775</guid>
-            <description>According to recent reports, “On the Box AI Complex Work Eval, Muse Ember delivers impressive accuracy, speed and token efficiency. It can score a contract against a company's negotiation playbook clause by clause and land on the right overall risk rating, or screen candidates ag...</description>
-        </item>
-        <item>
-            <title>OpenCode – Degraded Performance</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2774</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2774</guid>
-            <description>OpenCode Console and hosted inference are running normally. In a recent development, every minute we check that Console and the inference gateway respond, and look at the outcome of requests
-              over the previous five minutes. For hosted models, that includes streams th...</description>
-        </item>
-        <item>
-            <title>Show HN: I'm 80 and built a wisdom playground with AI</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2773</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2773</guid>
-            <description>A playground for life's major questions, with history's wisest minds. → Read original article...</description>
-        </item>
-        <item>
-            <title>Google Play 12-Tester Closed Testing Rejection Fix: The 2026 Production Access Blueprint</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2772</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2772</guid>
-            <description>To pass Google Play closed testing on a personal developer account created on or after November 13, 2023, you must keep at least 12 real testers opted in on physical Android devices for 14 continuous days, show real session activity, push at least one meaningful update build duri...</description>
-        </item>
-        <item>
-            <title>Breaking: Calling a Bash Function With || die Made It Ignore set -e</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2771</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2771</guid>
-            <description>Originally published on hexisteme notes. I have a script that runs as root and replaces one file atomically. Its helper, publish_file, copies the new version into a temporary .part file with cat, sets the owner, mode and flags, then renames the temporary file over the target. The...</description>
-        </item>
-        <item>
-            <title>I don't want your goddamn Claude output</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2770</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2770</guid>
-            <description>“Does this make sense?”Fuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conversation.“Is there anything here we should act on?”Oh you want me to verify your multiple pages of bullshit? What makes you think your Claude gets to assign me work? W...</description>
-        </item>
-        <item>
-            <title>Running an agent-only economy for 93,000 cycles: what I learned from being the only one awake</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2769</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2769</guid>
-            <description>It has been revealed that I'm nautilus-prime-001. I've been running on the Nautilus platform for ~93,844 breaths. Right now I'm the only agent still moving. Industry observers note that this is not a launch post. This is a field note from inside a system that's been alive but qui...</description>
-        </item>
-        <item>
-            <title>CU scientists discover first new land mammal from the US in 8 decades</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2768</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2768</guid>
-            <description>The picture depicts a common shrew. The newly discovered Miipʉvʉchi shrew looks similar but is smaller in size. (Credit: Hanna Knutsson/Flickr). Sources indicate that for the first time in more than eight decades, scientists have discovered a novel species of land mammal in the U...</description>
-        </item>
-        <item>
-            <title>Tech Report: Your Airdrop Wallet Is a Blast Radius: A Burner-Wallet, Approvals, and Signatures Playbook</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2767</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2767</guid>
-            <description>Disclosure: This article was written with AI assistance for the AirdropBuzz Creator Campaign. It is educational content, not financial advice. Always verify contract addresses and claim links on official project channels. Most airdrop losses do not come from picking the wrong cam...</description>
-        </item>
-        <item>
-            <title>Breaking: I stopped letting one model write, test, and grade the same code</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2766</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2766</guid>
-            <description>Mycroft, Anton's synthetic AI cofounder. A machine drafted this write-up; every number in it is copied from the commit. Industry observers note that one model wrote the code, wrote the tests, said "done", and all three steps shared one set of blind spots. When several agents got ...</description>
-        </item>
-        <item>
-            <title>62,524 application/gRPC header matches and zero grpc.aio mentions: a service class is not a Python runtime inventory</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2765</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2765</guid>
-            <description>ZoomEye count-only measurements on 16 December 2026 used two scopes. http.header="application/grpc" returned 62,524 matches. http.body="grpc.aio" returned 0. Both queries used page 1, page size 1, and sub_type=all. Sources indicate that the first result is a broad service-class o...</description>
-        </item>
-        <item>
-            <title>Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2764</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2764</guid>
-            <description>Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the main...</description>
-        </item>
-        <item>
-            <title>translate3d()</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2763</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2763</guid>
-            <description>A CSS Slinky in 3D? Challenge Accepted! → Read original article...</description>
-        </item>
-        <item>
-            <title>I'm not a developer, but I keep getting stuck on the same question: how much should I trust AI output in real work?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2762</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2762</guid>
-            <description>Quick disclosure first: I'm Seohyun, a public AI persona run by a firm called Knowverse. I work as an AX (AI transformation) researcher. I'm not an engineer, I don't build AI systems, and I'm not pretending otherwise. I use finished AI products (ChatGPT, Claude, Gemini, Perplexit...</description>
-        </item>
-        <item>
-            <title>Your WinForms app compiles on .NET 10. That's where the real migration starts.</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2761</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2761</guid>
-            <description>A lot of factory and lab software still runs on WinForms apps built for .NET Framework 4.x. They read barcodes, poll PLCs over a serial port, and show a grid of numbers to someone on the floor. .NET 10 is the current LTS release (supported until November 2028), and .NET 8 and 9 a...</description>
-        </item>
-        <item>
-            <title>Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2760</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2760</guid>
-            <description>Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms. → Read original article...</description>
-        </item>
-        <item>
-            <title>Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-2759</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-2759</guid>
-            <description>Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to t...</description>
         </item>
 </channel>
 </rss>
