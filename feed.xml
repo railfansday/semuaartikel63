@@ -4,8 +4,162 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel63/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 04:52:16 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:25:36 -0000</lastBuildDate>
     
+        <item>
+            <title>Gitlab.com now supports post-quantum SSH keys</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3054</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3054</guid>
+            <description>It has been revealed that gitLab.com now supports post-quantum SSH keys. With OpenSSH 10.6 or later, every part of the SSH connection you use to push and pull code can now resist attacks from future quantum computers. This article explains what changed, why it matters, and how to...</description>
+        </item>
+        <item>
+            <title>“Reject all” didn’t stop tracking on popular websites where the click worked</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3053</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3053</guid>
+            <description>Research Â· Data collected NovemberâDecember 2026 Â· OpenDingo. In a recent development, A visitor can see the banner and the button. The visitor canât see whether the site keeps its promise after the click. OpenDingo measured that, along with two problems that visitors canâ...</description>
+        </item>
+        <item>
+            <title>Show HN: ML News – Hacker News for machine learning related content</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3052</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3052</guid>
+            <description>Turn research papers and agent sessions into visual slide explainers, live benchmark sheets, and a searchable Cloud library. Daily ML papers with visual explainers, researcher opinions, podcasts, and guides — plus live evals. It has been revealed that ask Claude, Codex, or Cursor...</description>
+        </item>
+        <item>
+            <title>Tech Report: Wix refunded my com domain transfer, locked my account, and now claims ownership</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3051</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3051</guid>
+            <description>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._Has anyone resolved a similar registrar lockout issue? Has anyone resolved a similar registrar lockout problem? "Wix is now stating that because the transaction ...</description>
+        </item>
+        <item>
+            <title>Gigawatt Confusion — Episode 1/3</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3050</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3050</guid>
+            <description>A three-part series on the physical, industrial and financial realities of artificial intelligence. *Follow the electricity.*Imagine a car manufacturer announcing its revolutionary upcoming vehicle. Industry observers note that no information about its maximum speed, acceleration...</description>
+        </item>
+        <item>
+            <title>Tech Report: 0 of 61 Pages Indexed: How to Check Every URL's Index Status With the URL Inspection API</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3049</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3049</guid>
+            <description>In a recent development, search Console has shown this blog zero impressions every day since October 21. Before that, from late August, there were 16 impressions in total and no clicks. I wanted a real count of how many of its pages Google has indexed, not an impression. The answ...</description>
+        </item>
+        <item>
+            <title>Activation Lock · MDM · stain gate: the 30-second check before you buy a used MacBook or iPad</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3048</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3048</guid>
+            <description>I run a small repair counter in Asan Korea. People bring me MacBooks and iPads they bought second hand from Marketplace or a local seller. Most of them work. Some are locked to a stranger's Apple Account or to a firm MDM profile. A 2016 MacBook Pro may have a glowing bottom edge ...</description>
+        </item>
+        <item>
+            <title>Your sitemap and your robots.txt are already lying to each other</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3047</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3047</guid>
+            <description>Every site I build ends up with the same four files: a sitemap.xml, a robots.txt, an llms.txt and a block of JSON-LD. They are small, they are boring, and they are the only thing a crawler reads before it decides whether your page is worth anything. And they are always out of syn...</description>
+        </item>
+        <item>
+            <title>One Logo, 20+ Icon Files: Building a Local-Only App Icon Generator in the Browser</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3046</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3046</guid>
+            <description>It has been revealed that I keep shipping small side projects, and every single time I hit the same boring wall: one logo, twenty sizes, three platforms. So I built AppIconKit — a single-page tool that turns one logo into the whole app icon set. This post is about what each platf...</description>
+        </item>
+        <item>
+            <title>December 2026 Patch Tuesday: Exchange OWA Zero-Day Guide</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3045</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3045</guid>
+            <description>On 8 December 2026 Microsoft released its December Patch Tuesday updates, which BleepingComputer describes as a record number of fixes. Two of the flaws were exploited in attacks, and a third was publicly disclosed. This article gives MSP owners and IT leaders a working order of ...</description>
+        </item>
+        <item>
+            <title>Industry News: I tested Alibaba Cloud once and forgot to delete the API key. It just cost me $4,400. Don't be me.</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3044</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3044</guid>
+            <description>Yes, it's my own fault. Learn from me. In a recent development, in January I tested Alibaba Cloud's AI models, spent a few dollars and forgot about it. I had also accidentally committed the API key to a public GitHub repo. I removed the file the next day and felt very responsible...</description>
+        </item>
+        <item>
+            <title>Breaking: How I Built Deterministic 300-DPI Print-Ready PDF Generators in Python (Without Headless Chrome)</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3043</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3043</guid>
+            <description>When you build small consumer utilities that output printable PDFs—like Chinese handwriting practice sheets, 4×6 reception table signs, or family oral-history booklets—the default advice is always: "Just spin up Puppeteer or Playwright and call page.pdf().". I tried that route fi...</description>
+        </item>
+        <item>
+            <title>Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3042</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3042</guid>
+            <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of ...</description>
+        </item>
+        <item>
+            <title>Fifteen years in phone distribution: the bulk used-phone intake standard at a Cheonan and Asan repair counter</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3041</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3041</guid>
+            <description>My name is Myeongeun Oh. I spent 15 years in phone distribution before I opened FIX U (픽스유 천안 아이폰수리점) in Asan-si Korea. The counter is a one-room iPhone iPad and MacBook repair shop near Cheonan-Asan Station. Dealers send us trade-ins. Shops outside the area send repairs by couri...</description>
+        </item>
+        <item>
+            <title>Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3040</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3040</guid>
+            <description>Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead. → Read original article...</description>
+        </item>
+        <item>
+            <title>Tech Report: Debugging Memory Leaks in Production Without Panicking</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3039</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3039</guid>
+            <description>It has been revealed that A memory leak in production is one of the most stressful incidents an engineer can face. Dashboards turn red, pods restart at odd hours, and someone in the team chat asks whether the latest deploy caused it. The good news is that memory leaks are rarely ...</description>
+        </item>
+        <item>
+            <title>Tech Report: Let’s Create random() CSS Shapes</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3038</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3038</guid>
+            <description>Sources indicate that it’s me again to talk about CSS Shapes! This time, we are going to add a touch of randomness. In case you missed it, we got a upcoming random() function and making shapes is the perfect exercise to learn about it. Follow along to master this new CSS feature ...</description>
+        </item>
+        <item>
+            <title>Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3037</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3037</guid>
+            <description>Meta is introducing a upcoming optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share people' interests and shopping preferences with Facebook and Instagram. "This will help personalise your experience and show you better content, incl...</description>
+        </item>
+        <item>
+            <title>Cloudflare Introduces Spending Limits for Workers and Durable Objects</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3036</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3036</guid>
+            <description>InfoQ Homepage
+News
+Cloudflare Introduces Spending Limits for Workers and Durable Objects. Dec 19, 2026
+								
+								
+								
+									
+									3
+									min read. Recent findings suggest that cloudflare has recently introduced Spend Management in beta, allowing pay-as-you...</description>
+        </item>
+        <item>
+            <title>Tech Report: FBI: Artex Won't Wait for Human-Speed Containment Measures</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3035</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3035</guid>
+            <description>A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks. → Read original article...</description>
+        </item>
+        <item>
+            <title>AI states `pip install reqeusts`: a slopsquat verdict before you run it</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3034</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3034</guid>
+            <description>On 18 December 2026, one call checked six package names in a single response:. It has been revealed that two of those six names do not exist. One exists but looks like a trap. Three are fine. Industry observers note that that is the shape of the problem with letting a coding agen...</description>
+        </item>
+        <item>
+            <title>CISA Adds Critical Azure API Flaw to KEV Catalog</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3033</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3033</guid>
+            <description>Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable. → Read original article...</description>
+        </item>
+        <item>
+            <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3032</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3032</guid>
+            <description>A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result indicates that a server is not out of the flaw's reach just because Multipath TCP i...</description>
+        </item>
+        <item>
+            <title>Smart money, three lenses: 13F flows, congressional PTR trades and a macro pause window</title>
+            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3031</link>
+            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3031</guid>
+            <description>At 03:00 UTC on 19 December 2026, one hosted API answered three questions that people usually
+check on three different websites:. The top of each list, side by side:. None of these is a trade signal on its own. What the join gives you is a context for a trade:
+who has been accumu...</description>
+        </item>
         <item>
             <title>Bongo Cat</title>
             <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3030</link>
@@ -47,154 +201,6 @@ Points: 63
             <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3025</link>
             <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3025</guid>
             <description>Muse Video 2 turns your ideas, images and footage into finished scenes. Generate something newly introduced or rework existing clips, with precise control over the people, products, motion and sound in every shot. Muse Video 2 makes video with sound from text and reference images...</description>
-        </item>
-        <item>
-            <title>Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3024</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3024</guid>
-            <description>It has been revealed that stock ARM64EC on ewb233 with the arm-baseline Mesa driver. Three later passes on this stack averaged 14.67 FPS. Industry observers note that two runs per kernel. The driver moved dependency waits off the host. Sources indicate that three completed runs p...</description>
-        </item>
-        <item>
-            <title>Expanding our safeguards on AI research</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3023</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3023</guid>
-            <description>By Sam McCandlish, Co-Founder and Responsible Scaling Officer. Sources indicate that we’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)...</description>
-        </item>
-        <item>
-            <title>Ling-3.2-flash open weights vs Ling-3.2-air: 8 GPUs vs 4</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3022</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3022</guid>
-            <description>The Ling-3.2-flash open weights are real, MIT-licensed and large: Ant Group's inclusionAI lab published the full 560B-parameter checkpoint on Hugging Face on 7 December 2026, per the model card. My verdict for self-hosters: Flash is a landmark licence story but not a desktop mode...</description>
-        </item>
-        <item>
-            <title>Ask HN: How can one help improve open models?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3021</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3021</guid>
-            <description>I would probably work on an Allen ai model, because they publish their datasets and methodology. Find a useful behavior you would like to instill in a model and figure out how to augment their published post training process to accomplish it. If you’re successful, try to publiciz...</description>
-        </item>
-        <item>
-            <title>47% + 5% a survivor, capped at 67%: rebuilding Korea's work-injury survivor benefit calculator in a spreadsheet</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3020</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3020</guid>
-            <description>Sources indicate that want the spreadsheet pattern without the calculator? A free starter sheet is here: itch.io free starter · Gumroad ($0+). When a worker in Korea dies from a work-related injury, the survivors' benefit (유족급여) is built from four numbers: the average daily wage,...</description>
-        </item>
-        <item>
-            <title>LLM API Audit: One-Letter Test Beats Full-Response Tests</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3019</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3019</guid>
-            <description>It has been revealed that for a routine LLM API audit, the one-letter test is the better choice. A new paper, One Character at a Time (arXiv 2612.11470), reports that asking an endpoint for a single random letter reaches high detection power at lower observed cost than full-respo...</description>
-        </item>
-        <item>
-            <title>Tech Report: Context Mode for AI Coding Agents: I Measured 43% Less Peak Context on a Real Repo</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3018</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3018</guid>
-            <description>According to recent reports, the moment that sold me was a single test run. My agent ran vitest with the verbose reporter across the whole Hono source tree, which prints about 922 KB. With Context Mode on, 4.0 KB of that reached the model. Without it, OpenCode's own truncation st...</description>
-        </item>
-        <item>
-            <title>I built a free, privacy-first suite of marketing &amp; business calculators that runs 100% in your browser</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3017</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3017</guid>
-            <description>Whenever I needed to quickly check a campaign's break-even ROAS, model SaaS CAC &amp; LTV, or verify A/B split-test statistical significance, I kept running into the same frustrations: bloated finance sites covered in popups, gated "enter your email to see your result" forms, or clun...</description>
-        </item>
-        <item>
-            <title>Building a Zero-Dependency SVG Door Handing Converter (US ANSI vs DIN 107 vs UK HTM 59 vs ISO) and Open Sizing Dataset</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3016</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3016</guid>
-            <description>When an architect in Berlin, a builder in Los Angeles, and a factory engineer in China specify a left-hand inward-opening entrance door, two of them use opposite labels for the exact same swing arc. It has been revealed that under US ANSI/BHMA convention, handing is read from the...</description>
-        </item>
-        <item>
-            <title>Breaking: Evaluating User-Defined Spreadsheet Formulas Safely Without eval() Using a Shunting-Yard AST in TypeScript</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3015</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3015</guid>
-            <description>Live financial tables let accountants and ops leads write calculated columns such as if(amount &gt; 50000, round(amount * 0.18, 2), 0). Running eval() or new Function() on user-entered expressions in a multi-tenant SaaS app opens remote code / XSS execution paths and fails awkwardly...</description>
-        </item>
-        <item>
-            <title>Breaking: Building a Killa to Square Feet &amp; Residential Plot Subdivision Engine in TypeScript</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3014</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3014</guid>
-            <description>When agricultural land in Punjab, Haryana, Himachal Pradesh, or NCR transitions into plotted residential developments, farmhouses, or warehouses, builders and real estate platforms have to translate Killa directly into Square Feet—because construction BOQs, FAR/FSI calculations, ...</description>
-        </item>
-        <item>
-            <title>Two Surveyors, One Sapling: Designing Offline Sync for Plantation Field Records</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3013</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3013</guid>
-            <description>It has been revealed that A plantation record is made by people standing in a field, often with one bar of signal or none. They walk a block, find a sapling, look at it, and write down whether it is alive, stressed, dead or replaced. Weeks later someone else walks the same block ...</description>
-        </item>
-        <item>
-            <title>Tech Report: Async by default, meetings by exception: a one-page charter, decision docs and a meeting audit</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3012</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3012</guid>
-            <description>Remote teams do not fail because people stop caring. They fail because the office default -- walk to a desk, ask a quick question, call a five-minute status meeting -- disappears and nothing deliberate replaces it. The replacement is a small set of artefacts: a one-page charter, ...</description>
-        </item>
-        <item>
-            <title>Check-Ins Before the First Drink Order: My Airdrop Routine Between Cafe Shifts</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3011</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3011</guid>
-            <description>Recent findings suggest that disclosure: this article was written for the AirdropBuzz Creator Campaign. Approval is not a guarantee of a prize, and nothing here is financial advice. My day starts with drinks, not dashboards. I make beverages at a small cafe in Malaysia, and the f...</description>
-        </item>
-        <item>
-            <title>Firebase Dynamic Links shutdown 11 January 2027: fix it</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3010</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3010</guid>
-            <description>Industry observers note that firebase Dynamic Links shutdown 11 January 2027 is the day every link the service serves stops working. That covers links on your own custom domain and links on a page.link address. If people open your app from a shared link, a QR code, an email, or a...</description>
-        </item>
-        <item>
-            <title>Friday Squid Blogging: Two Hours of Squid</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3009</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3009</guid>
-            <description>It has been revealed that the Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.”
-As usual, you can also use this squid post to tal...</description>
-        </item>
-        <item>
-            <title>Latest Update: Quest Diagnostics breach exposes health data of 2.45 million patients</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3008</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3008</guid>
-            <description>Industry observers note that clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]. → Read original article...</description>
-        </item>
-        <item>
-            <title>Contabo got pwned. How bad is it? They'd like to know too</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3007</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3007</guid>
-            <description>It has been revealed that contabo is a small indie hosting manufacturer from Munich, with only 450,000 servers
-on four continents. In 2022, a majority of it was
-bought by KKR,
-a small indie private equity firm with only hundreds of billions of dollars. So let's not be too hard on...</description>
-        </item>
-        <item>
-            <title>The Future of Libjpeg-Turbo</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3006</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3006</guid>
-            <description>Industry observers note that there was an error while loading. Please reload this page. In a recent development, there was an error while loading. Please reload this page. Sources indicate that there was an error while loading. Please reload this page. According to recent reports...</description>
-        </item>
-        <item>
-            <title>Tech Report: Run Gemma 4 faster on desktop with upcoming LiteRT accelerators</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3005</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3005</guid>
-            <description>Google AI Edge’s cross-platform on-device inference runtime, LiteRT, already runs Gemma 4 on desktops and laptops, across Windows, macOS, and Linux. Out of the box, it leverages our open-source backends: XNNPACK for CPU and ML Drift for GPU. Now, LiteRT is even faster, with lates...</description>
-        </item>
-        <item>
-            <title>Industry News: GPT‑Live‑1.2 with full-duplex video</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3004</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3004</guid>
-            <description>A new voice model that can listen, speak, and see—all at the same time. We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. Recent findings suggest that with GPT‑Live‑1.2, ChatGPT can listen, speak, an...</description>
-        </item>
-        <item>
-            <title>Latest Update: Anthropic's Rattle Language</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3003</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3003</guid>
-            <description>Research preview. Not maintained and not accepting contributions. Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code. Rattle is a Rust-like, dependently-typed language with the following goals:. We built Rattle t...</description>
-        </item>
-        <item>
-            <title>Ask HN: Intentional Typos on HN?</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3002</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3002</guid>
-            <description>Recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes.Perhaps there are a non-trivial number of customers that are intentionally p...</description>
-        </item>
-        <item>
-            <title>Gemini Helium</title>
-            <link>https://railfansday.github.io/semuaartikel63/index.html#artikel-3001</link>
-            <guid>https://railfansday.github.io/semuaartikel63/index.html#artikel-3001</guid>
-            <description>Bringing best-in-class intelligence with speed and efficiency for high volume workflows. SVP, Google DeepMind and Chief AI Architect, Google. According to recent reports, we're introducing Gemini Helium, our newest model built for speed, efficiency, and high-volume tasks. It deli...</description>
         </item>
 </channel>
 </rss>
